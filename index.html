@@ -1,0 +1,1207 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Princess Files｜迪士尼公主女性形象檔案</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Ubuntu&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --royal:#4169E1; --navy:#003366; --snow:#F8F9FA; --blush:#FDE2E4;
+  --text:#22324a; --muted:#5d6e84;
+  --line:rgba(0,51,102,.12); --line-strong:rgba(0,51,102,.28);
+  --sans:'Noto Sans TC','PingFang TC','Microsoft JhengHei','Heiti TC',sans-serif;
+  --serif:'Noto Serif TC','Songti TC','PMingLiU','Noto Serif CJK TC',serif;
+  --fit:cover; --pos:center top;
+}
+
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--snow);color:var(--text);font:400 16px/1.85 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--navy);line-height:1.35}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;text-align:inherit}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--royal);outline-offset:3px}
+[hidden]{display:none!important}
+ul{list-style:none;padding:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ── 各時期色彩 token ── */
+[data-p="1"]{--c-bg:var(--blush);--c-ink:var(--navy);--c-acc:var(--royal);--ph-bg:#fff;--ph-ink:var(--royal);--chip-bg:rgba(0,51,102,.09);--b1:#fff;--b2:#fff;--orb:rgba(255,255,255,.55);}
+[data-p="2"]{--c-bg:var(--royal);--c-ink:#fff;--c-acc:var(--blush);--ph-bg:var(--blush);--ph-ink:var(--royal);--chip-bg:rgba(255,255,255,.18);--b1:var(--blush);--b2:#fff;--orb:rgba(253,226,228,.16);}
+[data-p="3"]{--c-bg:var(--navy);--c-ink:#fff;--c-acc:var(--blush);--ph-bg:var(--blush);--ph-ink:var(--navy);--chip-bg:rgba(255,255,255,.16);--b1:var(--blush);--b2:#fff;--orb:rgba(65,105,225,.35);}
+[data-p="4"]{--c-bg:#fff;--c-ink:var(--navy);--c-acc:var(--royal);--ph-bg:var(--blush);--ph-ink:var(--royal);--chip-bg:rgba(65,105,225,.12);--b1:var(--blush);--b2:var(--snow);--orb:rgba(253,226,228,.8);}
+
+/* ── 圖片／圖章 ── */
+.portrait{position:relative;aspect-ratio:3/4;border-radius:999px 999px 26px 26px;overflow:hidden;background-color:var(--ph-bg,var(--blush));background-size:var(--fit);background-position:var(--pos);background-repeat:no-repeat;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.portrait.ph{display:grid;place-items:center;background-image:radial-gradient(circle at 50% 38%,rgba(255,255,255,.55),rgba(255,255,255,0) 62%)}
+.ph .mono{font:900 clamp(60px,9vw,104px)/1 var(--serif);color:var(--ph-ink);margin-top:-8%}
+.ph .ph-sub{position:absolute;bottom:16px;left:0;right:0;text-align:center;font:500 12px var(--sans);letter-spacing:.16em;color:var(--ph-ink);opacity:.75;text-transform:uppercase;padding:0 10px}
+.portrait.mini{width:34px;height:34px;aspect-ratio:1;border-radius:50%;border:2px solid var(--c-bg);margin-left:-9px;box-shadow:none}
+.portrait.mini:first-child{margin-left:0}
+.portrait.mini .mono{font-size:15px;margin:0}
+.portrait.mini .ph-sub{display:none}
+.portrait.sq{aspect-ratio:1/1;border-radius:18px}
+.portrait.sq .mono{font-size:64px}
+
+/* ── 首頁：Hero ── */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:88px 0 100px}
+.hero:before{content:"";position:absolute;width:560px;height:560px;border-radius:50%;background:var(--blush);opacity:.11;right:-140px;top:-190px}
+.hero:after{content:"";position:absolute;width:380px;height:380px;border-radius:50%;border:2px solid var(--royal);left:-120px;bottom:-200px}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{letter-spacing:.22em;font:500 13px var(--sans);color:var(--blush);text-transform:uppercase}
+.hero h1{color:#fff;font-size:clamp(34px,6.2vw,64px);font-weight:900;margin:14px 0 18px;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--blush)}
+.hero p.lead{max-width:640px;font-size:18px;color:#dbe6f5}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:34px}
+.stats div{display:flex;flex-direction:column}
+.stats b{font:900 34px/1.1 var(--serif);color:var(--blush)}
+.stats span{font-size:14px;color:#b8c9e2}
+.cta{margin-top:36px;display:inline-flex;gap:10px;align-items:center;padding:14px 28px;border-radius:999px;background:var(--blush);color:var(--navy);font-weight:700;transition:transform .2s,box-shadow .2s}
+.cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.25)}
+
+/* ── 首頁：時間軸＋卡片輪播 ── */
+.explore{padding:64px 0 28px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+.sec-head h2{font-size:clamp(26px,4vw,36px);font-weight:900}
+.sec-head p{color:var(--muted);margin-top:4px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;background:var(--navy);color:#fff;font-size:20px;transition:background .2s,opacity .2s}
+.arrows button:hover:not(:disabled){background:var(--royal)}
+.arrows button:disabled{opacity:.28;cursor:default}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);margin:4px 0 8px;position:relative}
+.tl:before{content:"";position:absolute;left:12.5%;right:12.5%;top:13px;height:3px;background:var(--line-strong);border-radius:3px}
+.tl button{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;color:var(--muted);font-weight:500}
+.tl button i{width:28px;height:28px;border-radius:50%;background:var(--snow);border:3px solid var(--line-strong);transition:all .25s;z-index:1}
+.tl button.on{color:var(--navy);font-weight:700}
+.tl button.on i{background:var(--royal);border-color:var(--royal);box-shadow:0 0 0 6px rgba(65,105,225,.18)}
+.car{scroll-padding-inline:max(24px,calc((100% - 1120px)/2 + 24px));display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;position:relative;padding:18px max(24px,calc((100% - 1120px)/2 + 24px)) 44px;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.car::-webkit-scrollbar{display:none}
+.car.drag{scroll-snap-type:none;cursor:grabbing;scroll-behavior:auto}
+.car.drag .pcard{pointer-events:none}
+.pcard{flex:0 0 352px;scroll-snap-align:start;border-radius:30px;padding:26px 26px 22px;display:flex;flex-direction:column;gap:6px;min-height:620px;background:var(--c-bg);color:var(--c-ink);box-shadow:0 12px 34px rgba(0,51,102,.14);transition:transform .28s,box-shadow .28s;user-select:none;-webkit-user-select:none;position:relative;overflow:hidden}
+.pcard[data-p="4"]{border:1.5px solid rgba(65,105,225,.35)}
+.pcard:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(0,51,102,.22)}
+.pcard .top{display:flex;justify-content:space-between;font:600 12px var(--sans);letter-spacing:.2em;opacity:.78}
+.pcard .yrs{font:900 36px/1.15 var(--serif);margin-top:8px}
+.pcard .ttl{font:700 19px var(--serif);color:var(--c-ink)}
+.pcard .portrait{width:196px;margin:14px auto 6px}
+.pcard .who{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:4px}
+.pcard .who b{font:700 18px var(--serif)}
+.pcard .who span{font-size:13px;opacity:.82}
+.pcard .bl{font-size:14.5px;line-height:1.75;text-align:center;opacity:.95;margin-top:4px}
+.pcard .go{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 25%,transparent)}
+.avs{display:flex}
+.arrow{font-weight:700;font-size:15px;display:inline-flex;gap:6px;align-items:center;color:var(--c-ink)}
+.pcard:hover .arrow{transform:translateX(3px)}
+.hint{text-align:center;color:var(--muted);font-size:14px;margin-top:-8px}
+
+/* ── 首頁：研究框架與理論 ── */
+.band{padding:60px 0}
+.band.pink{background:var(--blush)}
+.fw{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.fw div{background:#fff;border-radius:20px;padding:18px 20px;border-top:4px solid var(--royal)}
+.fw b{display:block;font:700 18px var(--serif);color:var(--navy);margin-bottom:4px}
+.fw span{font-size:14.5px;color:var(--muted);line-height:1.7;display:block}
+.theories{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.theory{background:#fff;border-radius:24px;padding:24px 26px;box-shadow:0 6px 20px rgba(0,51,102,.08)}
+.theory .n{font:900 13px var(--sans);letter-spacing:.2em;color:var(--royal)}
+.theory h3{font-size:20px;margin:4px 0 2px}
+.theory .who{font-size:13px;color:var(--muted);margin-bottom:10px}
+.theory p{font-size:15px;line-height:1.85}
+.theory .see{margin-top:12px;font-size:13px;color:var(--navy);font-weight:700}
+.foot{background:var(--navy);color:#b8c9e2;padding:36px 0;font-size:14px}
+.foot b{color:#fff}
+
+/* ── 介紹頁：頂欄 ── */
+.topbar{position:sticky;top:0;z-index:30;background:rgba(248,249,250,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}
+.back{display:inline-flex;align-items:center;gap:6px;padding:8px 16px;border-radius:999px;background:var(--navy);color:#fff;font-weight:500;font-size:14px;white-space:nowrap;transition:background .2s}
+.back:hover{background:var(--royal)}
+.crumb{font-size:14px;color:var(--muted);white-space:nowrap}
+.crumb b{color:var(--navy)}
+.pills{display:flex;gap:6px;margin-left:auto;overflow-x:auto;scrollbar-width:none;padding:2px}
+.pills::-webkit-scrollbar{display:none}
+.pill{padding:6px 14px;border-radius:999px;font-size:14px;border:1.5px solid var(--line-strong);white-space:nowrap;color:var(--navy);transition:all .2s}
+.pill:hover{border-color:var(--royal)}
+.pill.on{background:var(--royal);border-color:var(--royal);color:#fff;font-weight:700}
+
+/* ── 介紹頁：Hero＋對話框 ── */
+.dhero{background:var(--c-bg);color:var(--c-ink);padding:52px 0 64px;position:relative;overflow:hidden}
+.dhero[data-p="4"]{border-bottom:1px solid var(--line)}
+.dhero:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--orb)}
+.dhero .wrap{display:grid;grid-template-columns:290px 1fr;gap:52px;align-items:start;position:relative}
+.dhero .portrait{width:100%}
+.dhero .ep{font:600 13px var(--sans);letter-spacing:.2em;opacity:.8;text-transform:uppercase}
+.dhero h1{color:var(--c-ink);font-size:clamp(34px,5.4vw,56px);font-weight:900;margin:6px 0 2px}
+.dhero .en{font:500 18px var(--serif);opacity:.85;font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chip{padding:4px 14px;border-radius:999px;font-size:13.5px;font-weight:500;background:var(--chip-bg);color:var(--c-ink)}
+.chat{text-align:left;display:flex;flex-direction:column;gap:18px;margin-top:26px}
+.msg{max-width:660px;opacity:0;transform:translateY(14px);animation:rise .65s cubic-bezier(.2,.8,.2,1) forwards}
+.msg:nth-child(2){animation-delay:.28s}.msg:nth-child(3){animation-delay:.56s}
+.msg .who{font-size:13px;font-weight:700;margin:0 0 5px 20px;color:var(--c-ink);opacity:.9}
+.bubble{position:relative;isolation:isolate;background:var(--b1);color:var(--navy);padding:16px 24px;border-radius:24px;box-shadow:0 8px 22px rgba(0,51,102,.14);font-size:16.5px;line-height:1.9}
+.msg:nth-child(even) .bubble{background:var(--b2)}
+.bubble:after{content:"";position:absolute;left:-7px;bottom:16px;width:18px;height:18px;background:inherit;transform:rotate(45deg);border-radius:4px;z-index:-1}
+[data-p="4"] .msg:nth-child(even) .bubble{box-shadow:0 8px 22px rgba(0,51,102,.14),inset 0 0 0 1.5px rgba(65,105,225,.25)}
+@keyframes rise{to{opacity:1;transform:none}}
+
+/* ── 介紹頁：內容區 ── */
+.dbody .wrap{display:grid;grid-template-columns:232px 1fr;gap:52px;padding-top:44px;padding-bottom:40px}
+.snav{position:sticky;top:78px;align-self:start;display:flex;flex-direction:column;gap:4px}
+.snav .cap{font:700 12px var(--sans);letter-spacing:.2em;color:var(--muted);padding:0 14px 8px}
+.snav a{display:flex;gap:12px;align-items:center;padding:10px 14px;border-radius:14px;color:var(--navy);text-decoration:none;font-weight:500;font-size:15px;transition:background .2s,color .2s}
+.snav a:hover{background:rgba(65,105,225,.1)}
+.snav a b{font:700 12px var(--sans);color:var(--royal);letter-spacing:.1em;min-width:20px}
+.snav a.on{background:var(--navy);color:#fff}
+.snav a.on b{color:var(--blush)}
+.snav hr{border:0;border-top:1px dashed var(--line-strong);margin:8px 6px}
+.ctx{background:#fff;border-radius:22px;padding:20px 24px;margin-bottom:44px;border:1px solid var(--line)}
+.ctx .cap{font:700 13px var(--sans);letter-spacing:.08em;color:var(--royal);margin-bottom:8px}
+.ctx li,.extra li{position:relative;padding-left:20px;margin:6px 0}
+.ctx li:before,.extra li:before{content:"";position:absolute;left:2px;top:.78em;width:8px;height:8px;border-radius:50%;background:var(--royal)}
+.sec{scroll-margin-top:88px;margin-bottom:60px}
+.sec>h2{display:flex;align-items:center;gap:14px;font-size:27px;font-weight:900;margin-bottom:22px}
+.sec>h2 .n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--royal);color:#fff;font:700 15px var(--sans);flex:none}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.tile{background:#fff;border-radius:18px;padding:16px 20px;border:1px solid var(--line)}
+.tile .k{font-size:13px;color:var(--royal);font-weight:700;letter-spacing:.06em}
+.tile .v{margin-top:2px;color:var(--navy);font-weight:500;line-height:1.7}
+.cards2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.tc{background:#fff;border-radius:20px;padding:20px 24px;border-left:5px solid var(--royal);box-shadow:0 4px 16px rgba(0,51,102,.06)}
+.cards2 .tc:nth-child(2n){border-left-color:var(--navy)}
+.tc h3{font:700 15px var(--sans);color:var(--royal);margin-bottom:6px;letter-spacing:.04em}
+.tc ul li{position:relative;padding-left:16px;margin:4px 0}
+.tc ul li:before{content:"";position:absolute;left:0;top:.8em;width:6px;height:6px;border-radius:50%;background:var(--royal)}
+.qa{display:grid;gap:14px}
+.q{background:#fff;border-radius:20px;padding:20px 26px;display:grid;grid-template-columns:46px 1fr;gap:2px 18px;box-shadow:0 4px 16px rgba(0,51,102,.06)}
+.q .qn{grid-row:span 2;width:46px;height:46px;border-radius:50%;background:var(--blush);color:var(--navy);display:grid;place-items:center;font:900 20px var(--serif)}
+.q h3{font:700 16px var(--sans);color:var(--royal)}
+.quote{background:var(--blush);border-radius:24px;padding:24px 28px 24px 34px;position:relative;color:var(--navy)}
+.quote:before{content:"”";position:absolute;right:22px;top:-2px;font:900 72px/1 var(--serif);color:var(--royal);opacity:.35}
+.lbl{font:700 13px var(--sans);letter-spacing:.08em;color:var(--royal);margin-bottom:4px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.pc>div{background:#fff;border-radius:20px;padding:20px 24px;box-shadow:0 4px 16px rgba(0,51,102,.06)}
+.pc .good{border-top:5px solid var(--royal)}
+.pc .bad{border-top:5px solid var(--navy)}
+.pc .bad .lbl{color:var(--navy)}
+.expect{margin-top:16px;background:var(--navy);color:#fff;border-radius:22px;padding:20px 28px}
+.expect .lbl{color:var(--blush)}
+.extra{margin-top:16px;background:#fff;border-radius:20px;border:1px solid var(--line);overflow:hidden}
+.extra summary{list-style:none;cursor:pointer;padding:16px 24px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:12px;align-items:center;line-height:1.6}
+.extra summary::-webkit-details-marker{display:none}
+.extra summary:after{content:"－";color:var(--royal);font-size:20px;flex:none}
+.extra:not([open]) summary:after{content:"＋"}
+.extra ul{padding:0 26px 18px 24px}
+.sub{font:700 14px var(--sans);color:var(--muted);letter-spacing:.1em;margin:28px 0 -4px}
+.spec{background:#fff;border-radius:22px;padding:20px 28px 16px;margin-bottom:16px;box-shadow:0 4px 16px rgba(0,51,102,.06)}
+.track{position:relative;height:10px;border-radius:999px;margin:58px 44px 46px;background:linear-gradient(90deg,var(--blush),var(--royal))}
+.track .nd{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--navy);transform:translate(-50%,-50%)}
+.track .lb{position:absolute;top:24px;transform:translateX(-50%);font-size:13.5px;white-space:nowrap;color:var(--navy);font-weight:500}
+.track .you{position:absolute;top:50%;width:28px;height:28px;border-radius:50%;background:var(--navy);border:4px solid #fff;box-shadow:0 3px 12px rgba(0,51,102,.45);transform:translate(-50%,-50%);z-index:2}
+.track .you span{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;font:700 12px var(--sans);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.spec .ml{font-weight:700;color:var(--navy);text-align:center}
+.src{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+
+
+/* ── 介紹頁：同時期其他例子 ── */
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.mini-card{background:var(--c-bg);color:var(--c-ink);border-radius:24px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;box-shadow:0 8px 22px rgba(0,51,102,.12);transition:transform .25s,box-shadow .25s;border:1.5px solid transparent}
+.mini-card[data-p="4"]{border-color:rgba(65,105,225,.35)}
+.mini-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,51,102,.2)}
+.mini-card .portrait{width:100%}
+.mini-card .yr{font:700 12px var(--sans);letter-spacing:.12em;opacity:.85;margin-top:6px}
+.mini-card h4{font:900 19px var(--serif);color:var(--c-ink)}
+.mini-card p{font-size:14px;line-height:1.65;opacity:.92}
+.mini-card .md{font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--chip-bg);align-self:flex-start;margin-top:auto}
+.note{background:var(--blush);border-radius:18px;padding:14px 20px;color:var(--navy);font-size:15px;margin-bottom:18px}
+.vt{position:relative;margin-top:14px;padding-left:30px}
+.vt:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:3px;background:var(--line-strong);border-radius:3px}
+.vt article{position:relative;background:#fff;border-radius:20px;padding:18px 24px;margin-bottom:14px;box-shadow:0 4px 16px rgba(0,51,102,.06)}
+.vt article:before{content:"";position:absolute;left:-29px;top:26px;width:15px;height:15px;border-radius:50%;background:var(--royal);border:3px solid var(--snow);box-shadow:0 0 0 2px var(--royal)}
+.vt .tag{display:inline-block;font:700 12px var(--sans);letter-spacing:.1em;color:#fff;background:var(--royal);padding:2px 12px;border-radius:999px}
+.vt h4{font-size:19px;margin:6px 0 0}
+.vt .meta{font-size:13.5px;color:var(--muted);margin-bottom:6px}
+.filmrow{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.film{background:#fff;border:1.5px solid var(--royal);border-radius:999px;padding:6px 18px;font-weight:700;color:var(--navy)}
+.film small{color:var(--royal);margin-left:6px;font-weight:700}
+.back3{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:20px}
+.pn button{flex:1;background:#fff;border:1.5px solid var(--line-strong);border-radius:20px;padding:14px 22px;transition:all .2s;display:flex;flex-direction:column;gap:2px}
+.pn button:hover{border-color:var(--royal);transform:translateY(-3px)}
+.pn button small{color:var(--royal);font-weight:700;letter-spacing:.1em;font-size:12px}
+.pn button b{font:700 18px var(--serif);color:var(--navy)}
+.pn button.next{text-align:right}
+
+/* ── 手機版 ── */
+@media(max-width:860px){
+.wrap{padding:0 18px}
+.dhero .wrap{grid-template-columns:1fr;gap:30px}
+.dhero .portrait{width:210px;margin:0 auto}
+.dhero .head{text-align:center}
+.chips{justify-content:center}
+.dbody .wrap{grid-template-columns:1fr;gap:20px}
+.snav{position:sticky;top:0;z-index:25;flex-direction:row;overflow-x:auto;background:var(--snow);padding:10px 0;margin:0 -18px;padding-left:18px;padding-right:18px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.snav::-webkit-scrollbar{display:none}
+.snav .cap,.snav hr{display:none}
+.snav a{white-space:nowrap;padding:8px 14px;background:#fff;border:1px solid var(--line)}
+.topbar{position:static}
+.topbar .wrap{flex-wrap:wrap}
+.pills{margin-left:0;width:100%}
+.crumb{display:none}
+.pc{grid-template-columns:1fr}
+.pcard{flex-basis:min(84vw,340px)}
+.sec{scroll-margin-top:70px}
+.tl button span{font-size:11.5px}
+.track{margin-left:30px;margin-right:30px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.msg{animation:none;opacity:1;transform:none}
+*{transition:none!important}
+}
+
+}
+
+
+/* ===== EDITORIAL RETRO REDESIGN ===== */
+:root{--royal:#4169E1;--navy:#003366;--snow:#A7BBC3;--blush:#C886A2;--paper:#F5F0E7;--ink:#243b4a;--line:rgba(36,59,74,.22);--serif:Georgia,'Times New Roman','Noto Serif TC',serif}
+body{background:var(--paper);color:var(--ink);font-family:Georgia,'Noto Sans TC',serif;background-image:radial-gradient(rgba(36,59,74,.075) .7px,transparent .7px);background-size:5px 5px}
+h1,h2,h3,h4{color:var(--ink);font-family:Georgia,'Noto Serif TC',serif}
+.masthead{background:var(--snow);border-bottom:1px solid rgba(36,59,74,.3);position:relative;z-index:20}
+.masthead-inner{max-width:1240px;margin:auto;padding:17px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font:900 21px/1 Georgia,serif;letter-spacing:.08em;white-space:nowrap}
+.brand .crown{font-size:38px;color:var(--blush);transform:rotate(-9deg)}
+.brand i{font-style:italic;color:var(--blush)}
+.brand small{display:block;margin-top:7px;font:600 9px/1.2 Arial,sans-serif;letter-spacing:.2em;color:#526775}
+.era-nav{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:9px}
+.sticker{padding:8px 13px;border:1.5px solid var(--ink);border-radius:3px 10px 4px 9px;background:#fff;color:var(--ink);font:700 11px/1 Arial,sans-serif;letter-spacing:.09em;box-shadow:3px 3px 0 rgba(36,59,74,.15);transform:rotate(-1deg);transition:transform .2s,box-shadow .2s}
+.sticker:nth-child(even){transform:rotate(1.5deg)}.sticker:hover{transform:translateY(-3px) rotate(0);box-shadow:4px 6px 0 rgba(36,59,74,.17)}
+.home-sticker{background:var(--blush);color:white}.s-blue{background:#A7BBC3}.s-pink{background:#E9B6C8}.s-purple{background:#C8B8D9}.s-green{background:#B8C9A8}
+.hero{background:var(--paper);color:var(--ink);padding:70px 0 60px;border-bottom:1px solid var(--line);background-image:radial-gradient(rgba(36,59,74,.08) .7px,transparent .7px);background-size:6px 6px}
+.hero:before{width:390px;height:390px;background:var(--blush);opacity:.12;right:-80px;top:-150px;border-radius:0;transform:rotate(24deg)}
+.hero:after{width:230px;height:230px;border:1px solid var(--blush);border-radius:50%;left:auto;right:8%;bottom:-150px}
+.hero .wrap{max-width:1120px}.eyebrow{color:#7b5969;font:700 11px Arial,sans-serif;letter-spacing:.24em}
+.hero h1{color:var(--navy);font-size:clamp(43px,7vw,82px);line-height:1.12;letter-spacing:-.04em;margin:18px 0 22px;max-width:850px}
+.hero h1 em{color:var(--blush);font-style:italic;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+.hero p.lead{max-width:680px;color:#536875;font:17px/1.9 Georgia,'Noto Sans TC',serif}
+.stats{gap:12px 42px;margin-top:32px}.stats b{color:var(--blush);font-size:39px}.stats span{color:#667984}
+.cta{background:var(--navy);color:white;border-radius:0;padding:14px 24px;font:700 12px Arial,sans-serif;letter-spacing:.14em;box-shadow:5px 5px 0 var(--blush);transition:transform .2s}.cta:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--blush)}
+.explore{padding:60px 0 35px}.sec-head{align-items:end}.sec-head h2{font-size:clamp(27px,4vw,40px);letter-spacing:-.025em}.sec-head p{color:#667984}.sec-head h2:after{content:' ✳';color:var(--blush);font-size:.65em}
+.tl button{color:#60727c}.tl button.on{color:var(--navy)}.tl i{background:var(--blush)}
+.car{padding:12px max(24px,calc((100vw - 1120px)/2)) 34px;gap:20px}
+.pcard{flex-basis:clamp(300px,34vw,440px);min-height:610px;border-radius:2px;padding:26px 25px 22px;background:#d6e0e1;color:#fff;box-shadow:8px 9px 0 rgba(36,59,74,.15);border:1px solid rgba(36,59,74,.18);isolation:isolate;transition:transform .28s,box-shadow .28s}
+.pcard[data-p="2"]{background:#d8b8c5}.pcard[data-p="3"]{background:#aeb8ce}.pcard[data-p="4"]{background:#c5cdb7}
+.pcard .portrait{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;margin:0;border-radius:0;background-size:cover;background-position:center 24%;opacity:.9;z-index:-2;box-shadow:none}
+.pcard:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,39,53,.62) 0%,rgba(18,39,53,.13) 35%,rgba(18,39,53,.28) 55%,rgba(18,39,53,.83) 100%)}
+.pcard>*{position:relative;z-index:1}.pcard .top{font:700 10px Arial,sans-serif;letter-spacing:.2em;color:#fff}.pcard .yrs{font:italic 43px/1.1 Georgia,serif;margin-top:12px;color:#fff}.pcard .ttl{font:700 19px Georgia,'Noto Serif TC',serif;color:#fff;max-width:230px}.pcard .who{align-items:flex-start;text-align:left;margin-top:auto;margin-bottom:8px}.pcard .who b{font:700 25px Georgia,'Noto Serif TC',serif;color:#fff}.pcard .who span{color:#fff}.pcard .bl{text-align:left;color:#fff;max-width:310px;font-size:14px}.pcard .go{border-color:rgba(255,255,255,.55)}.pcard .arrow{color:#fff}.pcard .avs{display:none}.pcard:hover{transform:translateY(-5px) rotate(-.4deg);box-shadow:12px 14px 0 rgba(36,59,74,.2)}
+.pcard .portrait.ph{background-image:radial-gradient(circle at 50% 38%,rgba(255,255,255,.3),rgba(255,255,255,0) 62%)}.pcard .portrait.ph .mono{font-size:clamp(100px,16vw,180px);color:rgba(255,255,255,.4)}.pcard .portrait.ph .ph-sub{color:#fff}
+.hint{color:#75838a;font:italic 12px Georgia,serif}.band{background:#e5ebea;padding:58px 0}.band.pink{background:#f0e1e5}.fw{gap:12px}.fw>div,.theory{border:1px solid rgba(36,59,74,.18);border-radius:0;background:rgba(255,255,255,.58);box-shadow:4px 4px 0 rgba(36,59,74,.07)}.fw b,.theory h3{color:var(--navy)}.theory .n{color:var(--blush)}.foot{background:var(--navy);color:#e1e6e7}.foot b{color:#fff}
+/* Princess profile pages: pastel browser frame + archival paper canvas */
+.detail{min-height:100vh;background:#f4ecee;padding:14px 14px 32px}
+.topbar{position:sticky;top:0;background:rgba(253,226,228,.96);border:1px solid rgba(200,134,162,.5);box-shadow:0 4px 14px rgba(74,48,62,.08);backdrop-filter:blur(12px)}
+.topbar .wrap{max-width:1320px;padding-top:12px;padding-bottom:12px}.back{background:var(--navy);border-radius:2px;font:700 11px Arial,sans-serif;letter-spacing:.05em}.crumb{font:12px Georgia,serif;color:#765f69}.crumb b{color:var(--navy)}.pill{border-radius:2px;background:#fff;border:1px solid rgba(65,105,225,.3);font:700 11px Arial,sans-serif}.pill.on{background:var(--royal);border-color:var(--royal)}
+.dhero{max-width:1320px;margin:18px auto 0;background:#fff;color:var(--ink);padding:58px 5.5%;border:1px solid rgba(36,59,74,.16);box-shadow:0 12px 35px rgba(54,39,47,.07);background-image:radial-gradient(rgba(36,59,74,.07) .65px,transparent .65px);background-size:5px 5px}
+.dhero:before{width:300px;height:300px;right:-80px;top:-80px;border:1px dashed rgba(200,134,162,.5);background:rgba(200,134,162,.08)}
+.dhero .wrap{grid-template-columns:minmax(220px,330px) 1fr;gap:54px;max-width:1100px}.dhero .portrait{border-radius:0;width:100%;aspect-ratio:3/4;filter:grayscale(1);border:1px solid #d7cdd0;box-shadow:9px 9px 0 #f4e0e7}.dhero .head{padding-top:12px}.dhero .ep{color:#9a6c80;letter-spacing:.15em;font:700 11px Arial,sans-serif}.dhero h1{color:var(--navy);font-size:clamp(38px,5vw,64px)}.dhero .en{color:#8e7180}.chips{gap:8px}.chip{border:1px solid rgba(200,134,162,.45);background:#f9edf1;color:#755469;border-radius:2px;font:700 11px Arial,sans-serif;letter-spacing:.05em}
+.chat{gap:14px}.msg .who{font:italic 12px Georgia,serif;color:#9b7183}.bubble{background:#fffaf5;color:#394d59;border:1px solid rgba(200,134,162,.32);border-radius:2px;box-shadow:4px 4px 0 rgba(200,134,162,.12);font:16px/1.9 Georgia,'Noto Sans TC',serif}.msg:nth-child(even) .bubble{background:#fceef2}.bubble:after{display:none}
+.dbody .wrap{max-width:1320px;grid-template-columns:220px 1fr;gap:34px;padding-top:30px}.snav{background:#f9e9ee;border:1px solid rgba(200,134,162,.35);padding:16px;top:88px}.snav .cap{color:#a16d83}.snav a{border-radius:2px;color:#435a67;font-size:13px}.snav a.on{background:var(--navy)}.ctx{border-radius:2px;border:1px solid rgba(36,59,74,.15);box-shadow:4px 4px 0 rgba(36,59,74,.06)}.ctx .cap{color:#a16d83}.sec h2{font-size:26px}.detail .foot{max-width:1320px;margin:0 auto}
+@media(max-width:760px){.masthead-inner{align-items:flex-start;flex-direction:column;padding:14px 18px}.era-nav{justify-content:flex-start;gap:7px}.sticker{font-size:9px;padding:7px 9px}.hero{padding:48px 0 52px}.hero h1{font-size:44px}.pcard{flex-basis:82vw;min-height:560px}.detail{padding:0 0 18px}.topbar{position:relative}.topbar .wrap{flex-wrap:wrap}.crumb{white-space:normal}.pills{width:100%;margin-left:0}.dhero{margin:10px 10px 0;padding:32px 18px}.dhero .wrap{grid-template-columns:1fr;gap:26px}.dhero .portrait{width:min(68vw,240px);margin:auto}.dhero .head{text-align:center}.dbody .wrap{grid-template-columns:1fr;gap:16px;padding:20px 12px}.snav{position:relative;top:auto;flex-direction:row;overflow-x:auto}.snav .cap,.snav hr{display:none}.snav a{white-space:nowrap}.ctx{padding:16px}}
+
+/* ===== FILE FOLDER HOMEPAGE inspired by IMG_2966 ===== */
+:root{--folder-paper:#f4efe5;--folder-blue:#b9cbd1;--folder-pink:#e4c4ce;--folder-sage:#c6cdb8;--folder-ink:#34434a}
+#home .hero{padding:48px 0 44px;background:#dce2df;border-bottom:1px solid rgba(52,67,74,.2)}
+#home .hero h1{font-size:clamp(36px,6vw,70px);color:#33434b;max-width:760px}
+#home .hero h1 em{color:#b77991;text-decoration:none}
+#home .hero p.lead{color:#56666b}
+#home .stats b{color:#b77991}
+#home .explore{padding:40px 0 35px}
+#home .sec-head{margin-bottom:16px}
+#home .sec-head h2{font-size:clamp(25px,3.5vw,36px)}
+#home .car{display:grid;grid-template-columns:repeat(2,minmax(260px,1fr));overflow:visible;gap:30px;padding:25px max(24px,calc((100vw - 1120px)/2 + 24px)) 48px;scroll-snap-type:none;cursor:default}
+#home .pcard{min-height:430px;flex:none;width:100%;border-radius:4px 18px 4px 4px;padding:32px 26px 22px;overflow:visible;background:#e5d9c5;color:var(--folder-ink);box-shadow:0 10px 0 rgba(52,67,74,.08);border:1px solid rgba(52,67,74,.18);transition:transform .32s ease,box-shadow .32s ease;isolation:isolate}
+#home .pcard:before{content:"";position:absolute;left:0;top:-20px;width:44%;height:22px;background:inherit;border:1px solid rgba(52,67,74,.15);border-bottom:0;border-radius:9px 9px 0 0}
+#home .pcard[data-p="2"]{background:#e4c4ce}
+#home .pcard[data-p="3"]{background:#c8bed6}
+#home .pcard[data-p="4"]{background:#b9cbd1}
+#home .pcard:after{content:none}
+#home .pcard:hover{transform:translateY(-12px);box-shadow:0 18px 0 rgba(52,67,74,.12)}
+#home .pcard .top{color:#6b7475;font-size:11px;letter-spacing:.16em}
+#home .pcard .yrs{color:#35464e;font-size:clamp(32px,4vw,45px)}
+#home .pcard .ttl{color:#35464e;font-size:18px}
+#home .pcard .portrait{position:relative;inset:auto;width:180px;height:200px;aspect-ratio:auto;margin:18px auto 6px;border-radius:0;background:#fff;border:8px solid #fff;box-shadow:2px 5px 12px #0002;z-index:0;transform:rotate(-2deg);opacity:1}
+#home .pcard:nth-child(even) .portrait{transform:rotate(2deg)}
+#home .pcard .who{align-items:center;text-align:center;margin-top:8px}
+#home .pcard .who b{color:#35464e;font-size:21px}
+#home .pcard .who span,#home .pcard .bl{color:#4e5d62}
+#home .pcard .bl{text-align:center;margin:4px auto;max-width:330px}
+#home .pcard .go{border-color:#7f8c8f;color:#35464e}
+#home .pcard .arrow{color:#35464e}
+#home .pcard .avs{display:flex}
+#home .pcard .portrait-img{width:100%;height:100%;object-fit:cover;display:block}
+#home .pcard .portrait.ph .mono,#home .pcard .portrait.ph .ph-sub{display:none}
+#home .tl,#home .arrows{display:none}
+#home .hint{margin:0;color:#66777d}
+.folder-label{position:absolute;top:10px;right:20px;font:700 10px Arial,sans-serif;letter-spacing:.16em;color:#65757a}
+#home .pcard.extracting{animation:folderExtract .48s ease forwards;z-index:10}
+@keyframes folderExtract{0%{transform:translateY(-12px) scale(1)}55%{transform:translateY(-28px) scale(1.025)}100%{transform:translateY(-55px) scale(1.04);opacity:0}}
+/* paper portrait image */
+.portrait-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait:has(.portrait-img) .mono,.portrait:has(.portrait-img) .ph-sub{display:none}
+/* profile archive */
+.detail{background:#e8dedb}
+.detail .dhero{background-color:#f8f4ec;background-image:linear-gradient(90deg,rgba(200,134,162,.08) 1px,transparent 1px);background-size:24px 100%;border:1px solid #d4c6c0;box-shadow:7px 7px 0 rgba(52,67,74,.08)}
+.detail .dhero .portrait{filter:none;border:9px solid white;box-shadow:8px 8px 0 #e4c4ce}
+.detail .dbody .ctx,.detail .dbody .tile,.detail .dbody .tc,.detail .dbody .q,.detail .dbody .spec,.detail .dbody .quote{background:#fbf8f1;border-color:#d8cbc1;border-radius:3px;box-shadow:3px 4px 0 rgba(52,67,74,.06)}
+.detail .snav{background:#e4c4ce;border:1px solid #cfacba;box-shadow:4px 4px 0 #0000000c;border-radius:3px}
+.detail .snav a{border-radius:2px;background:#f8f4ec;border:1px solid #d6c5c8}
+.detail .snav a.on{background:#344d5a;color:#fff}
+.detail .sec{background:#f8f4ec;padding:22px;border:1px solid #d7c9c0;box-shadow:5px 5px 0 rgba(52,67,74,.06);margin-bottom:28px}
+.detail .sec>h2{font-size:23px;border-bottom:1px dashed #c8b6b3;padding-bottom:12px}
+.detail .sec>h2 .n{border-radius:2px;background:#b77991}
+.detail .snav a{cursor:pointer}
+@media(max-width:760px){#home .car{grid-template-columns:1fr;padding:28px 18px;gap:26px}#home .pcard{min-height:420px}#home .pcard .portrait{width:150px;height:170px}}
+
+/* contents behave as paper tabs: text appears only when selected */
+.detail .sec.folded > :not(h2){display:none}
+.detail .sec.folded{padding-bottom:18px}
+.detail .sec:not(.folded)>:not(h2){animation:paperReveal .3s ease}
+@keyframes paperReveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* Homepage folders: one vertical stack with princess photos peeking out */
+#home .explore{padding-top:34px}
+#home .car.folder-stack{display:flex;flex-direction:column;gap:18px;max-width:940px;margin:0 auto;padding:34px 28px 38px;overflow:visible;cursor:default}
+#home .pcard.folder{display:block;position:relative;flex:none;width:100%;min-height:166px;height:166px;text-align:left;border-radius:5px 18px 5px 5px;padding:28px 34px;background:#e5d9c5;color:#35464e;border:1px solid rgba(52,67,74,.22);box-shadow:0 7px 0 rgba(52,67,74,.10),0 12px 20px rgba(30,40,45,.08);overflow:visible;isolation:isolate;transition:transform .28s ease,box-shadow .28s ease}
+#home .pcard.folder:before{content:"";position:absolute;top:-19px;left:0;width:34%;height:20px;border:1px solid rgba(52,67,74,.2);border-bottom:0;border-radius:9px 9px 0 0;background:inherit}
+#home .pcard.folder:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,rgba(255,255,255,.18),transparent 45%);pointer-events:none;z-index:-1}
+#home .pcard.folder[data-p="2"]{background:#e4c4ce}
+#home .pcard.folder[data-p="3"]{background:#c8bed6}
+#home .pcard.folder[data-p="4"]{background:#b9cbd1}
+#home .pcard.folder:hover{transform:translateY(-7px);box-shadow:0 11px 0 rgba(52,67,74,.10),0 18px 25px rgba(30,40,45,.12)}
+#home .folder-tab{position:absolute;top:10px;right:22px;font:700 10px Arial,sans-serif;letter-spacing:.17em;color:#65757a}
+#home .folder-year{display:block;font:italic 32px Georgia,serif;color:#344d5a;line-height:1.1;margin-bottom:6px}
+#home .folder-title{display:block;font:600 19px "Noto Serif TC",serif;color:#35464e}
+#home .folder-note{display:block;margin-top:7px;font-size:12px;color:#56666b;max-width:55%}
+#home .folder-action{position:absolute;bottom:18px;left:34px;font-size:11px;letter-spacing:.08em;color:#53656b;border-bottom:1px solid #8b999c;padding-bottom:3px}
+#home .folder-photos{position:absolute;right:28px;top:-28px;width:38%;height:190px;pointer-events:none}
+#home .folder-photo{position:absolute;width:118px;height:152px;padding:7px;background:#fff;box-shadow:3px 7px 13px #0002;border:1px solid #e6e1d9;display:block}
+#home .folder-photo img{display:block;width:100%;height:100%;object-fit:cover}
+#home .photo-snow{right:80px;top:6px;transform:rotate(-7deg)}
+#home .photo-cinderella{right:4px;top:19px;transform:rotate(6deg)}
+#home .photo-ariel{right:78px;top:7px;transform:rotate(-6deg)}
+#home .photo-mulan{right:3px;top:21px;transform:rotate(7deg)}
+#home .photo-rapunzel{right:77px;top:5px;transform:rotate(-7deg)}
+#home .photo-elsa{right:2px;top:19px;transform:rotate(6deg)}
+#home .photo-raya{right:24px;top:7px;transform:rotate(5deg)}
+#home .pcard.folder.extracting{animation:folderExtract .48s ease forwards;z-index:10}
+@media(max-width:760px){#home .car.folder-stack{padding:28px 16px 34px;gap:16px}#home .pcard.folder{min-height:155px;height:155px;padding:26px 20px}#home .folder-year{font-size:25px}#home .folder-title{font-size:16px}#home .folder-note{max-width:52%;font-size:10px}#home .folder-action{left:20px;bottom:14px}#home .folder-photos{right:8px;top:-24px;width:48%;height:170px}#home .folder-photo{width:85px;height:115px;padding:5px}#home .photo-snow{right:55px}#home .photo-cinderella{right:0}#home .photo-ariel{right:55px}#home .photo-mulan{right:0}#home .photo-rapunzel{right:55px}#home .photo-elsa{right:0}#home .photo-raya{right:18px}}
+
+.era-switch{max-width:1120px;margin:12px auto 0;padding:0 24px}.era-switch button{min-width:0}.era-switch .era-single{margin-left:auto;color:var(--muted);font-size:13px}@media(max-width:760px){.era-switch{padding:0 12px}.era-switch button{padding:10px 12px}.era-switch button b{font-size:15px}}
+
+.era-switch button:disabled{opacity:.32;cursor:not-allowed;transform:none}.era-switch button:disabled:hover{border-color:var(--line-strong);transform:none}
+
+/* 修正公主個人檔案照片：完整顯示，不裁切 */
+.detail .dhero .portrait {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  background-color: #fff;
+}
+
+.detail .dhero .portrait-img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+
+
+
+/* ==================================================================
+   v2：統一字體、共用 masthead、公主翻書、內容翻頁筆記本
+   ================================================================== */
+:root{
+  --f:'Ubuntu','Chiron GoRound TC',sans-serif;
+  --sans:var(--f);--serif:var(--f);
+  --ink2:#34434a;--navy2:#344d5a;--acc:#b77991;--paper2:#fbf8f1;--edge:#d7c9c0;
+}
+html,body,button,input,select,textarea,h1,h2,h3,h4,p,li,span,div,a,b,i,em,small,figcaption,summary{font-family:var(--f)!important}
+body{font-family:var(--f)}
+.crown{font-family:var(--f)}
+
+/* 各時期檔案夾色 */
+.detail[data-p="1"]{--pc:#e5d9c5;--pl:#f3ecde;--pd:#b9a57f}
+.detail[data-p="2"]{--pc:#e4c4ce;--pl:#f6e6eb;--pd:#b77991}
+.detail[data-p="3"]{--pc:#c8bed6;--pl:#e9e4f0;--pd:#8f7fb0}
+.detail[data-p="4"]{--pc:#b9cbd1;--pl:#e1eaed;--pd:#6f98a5}
+
+.detail{background:transparent;padding:0}
+.detail .topbar{position:static;background:transparent;border:0;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px dashed rgba(52,67,74,.28)}
+.detail .topbar .wrap{max-width:1180px;padding-top:14px;padding-bottom:14px}
+.detail .back{background:var(--navy2);border-radius:100px;padding:9px 20px;font-weight:700;font-size:13px;letter-spacing:.06em;box-shadow:3px 3px 0 var(--pd);transition:transform .2s,box-shadow .2s}
+.detail .back:hover{background:var(--navy2);transform:translate(2px,2px);box-shadow:1px 1px 0 var(--pd)}
+.detail .crumb{font-size:13px;letter-spacing:.06em;color:#5d6e75}
+.detail .crumb b{color:var(--navy2)}
+
+/* ─────────── 公主檔案：翻書 ─────────── */
+.bookwrap{max-width:1180px;margin:0 auto;padding:34px 24px 6px}
+.book-cover{position:relative;background:var(--pc);border:1px solid rgba(52,67,74,.24);border-radius:8px 24px 8px 8px;padding:16px;box-shadow:0 9px 0 rgba(52,67,74,.10),0 20px 30px rgba(30,40,45,.12)}
+.book-cover:before{content:"";position:absolute;left:0;top:-19px;width:30%;height:20px;border:1px solid rgba(52,67,74,.24);border-bottom:0;border-radius:9px 9px 0 0;background:var(--pc)}
+.book{position:relative;display:grid;grid-template-columns:1fr 1fr;height:clamp(600px,calc(100vh - 210px),700px);perspective:2600px;background:var(--paper2);border-radius:3px;box-shadow:0 0 0 1px rgba(52,67,74,.18),0 2px 0 3px #efe8d9,0 4px 0 4px rgba(52,67,74,.12)}
+.pg{position:relative;display:flex;flex-direction:column;overflow:hidden;padding:30px 38px 22px;background:var(--paper2);background-image:linear-gradient(transparent 31px,rgba(183,121,145,.07) 32px);background-size:100% 32px}
+.pg-l{border-radius:3px 0 0 3px;background-image:linear-gradient(90deg,transparent calc(100% - 46px),rgba(52,67,74,.13) 100%),linear-gradient(transparent 31px,rgba(183,121,145,.07) 32px);background-size:100% 100%,100% 32px}
+.pg-r{border-radius:0 3px 3px 0;background-image:linear-gradient(270deg,transparent calc(100% - 46px),rgba(52,67,74,.13) 100%),linear-gradient(transparent 31px,rgba(183,121,145,.07) 32px);background-size:100% 100%,100% 32px}
+.spine{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:rgba(52,67,74,.28);z-index:2;pointer-events:none}
+
+.pg .pg-head{flex:none;text-align:left}
+.pg .ep{font-size:12px;font-weight:700;letter-spacing:.2em;color:#9a6c80;text-transform:uppercase}
+.pg h1{font-size:clamp(32px,3.6vw,46px);font-weight:900;color:var(--navy2);margin:4px 0 0;line-height:1.2}
+.pg .en{font-size:16px;color:#8e7180;letter-spacing:.06em;margin-top:2px}
+.pg .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}
+.pg .chip{border-radius:100px;background:var(--pl);color:#4c4a52;border:1px solid var(--pd);padding:3px 13px;font-size:12.5px;font-weight:500;letter-spacing:.04em}
+.polaroid{position:relative;flex:1;min-height:0;margin:20px auto 12px;width:min(100%,330px);background:#fff;padding:10px 10px 34px;box-shadow:2px 7px 16px rgba(0,0,0,.22);transform:rotate(-1.6deg);display:flex;flex-direction:column}
+.polaroid:before{content:"";position:absolute;left:50%;top:-12px;width:90px;height:24px;margin-left:-45px;background:rgba(228,196,206,.82);transform:rotate(3deg);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.polaroid img{flex:1;min-height:0;width:100%;object-fit:contain;background:#f1ece2;display:block}
+.polaroid figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-size:12px;letter-spacing:.18em;color:#6b7475;text-transform:uppercase}
+.folio{flex:none;display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:.2em;color:#8a979b;text-transform:uppercase;padding-top:8px;border-top:1px dashed rgba(52,67,74,.2)}
+.say{flex:1;min-height:0;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding:4px 4px 10px 2px;scrollbar-width:thin;scrollbar-color:var(--pd) transparent}
+.say::-webkit-scrollbar{width:5px}.say::-webkit-scrollbar-thumb{background:var(--pd);border-radius:5px}
+.pg .msg{opacity:1;transform:none;animation:none;max-width:none}
+.pg .bubble{padding:12px 18px;font-size:clamp(13.5px,1.18vw,15px);line-height:1.75;background:#fff;border:1px solid rgba(52,67,74,.16);border-radius:3px 16px 16px 16px;box-shadow:3px 3px 0 var(--pl);color:#394d59}
+.pg .msg:nth-child(2) .bubble{background:var(--pl);border-radius:16px 3px 16px 16px}
+.pg .msg:nth-child(3) .bubble{background:#fff}
+
+/* 翻頁中的紙張 */
+.flipper{position:absolute;top:0;height:100%;width:50%;transform-style:preserve-3d;z-index:5;pointer-events:none}
+.flipper.fwd{left:50%;transform-origin:left center;animation:flipF 1.15s cubic-bezier(.5,.05,.25,1) forwards}
+.flipper.bwd{left:0;transform-origin:right center;animation:flipB 1.15s cubic-bezier(.5,.05,.25,1) forwards}
+.flipper .face{position:absolute!important;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flipper .face.bk{transform:rotateY(180deg)}
+.flipper .face:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0}
+.flipper.fwd .face.ft:after{background:linear-gradient(90deg,rgba(214,198,168,.55),rgba(0,0,0,0) 70%);animation:shadeIn 1.15s ease-in forwards}
+.flipper.fwd .face.bk:after{background:linear-gradient(270deg,rgba(214,198,168,.55),rgba(0,0,0,0) 70%);animation:shadeOut 1.15s ease-out forwards}
+.flipper.bwd .face.ft:after{background:linear-gradient(270deg,rgba(214,198,168,.55),rgba(0,0,0,0) 70%);animation:shadeIn 1.15s ease-in forwards}
+.flipper.bwd .face.bk:after{background:linear-gradient(90deg,rgba(214,198,168,.55),rgba(0,0,0,0) 70%);animation:shadeOut 1.15s ease-out forwards}
+@keyframes flipF{to{transform:rotateY(-180deg)}}
+@keyframes flipB{to{transform:rotateY(180deg)}}
+@keyframes shadeIn{0%{opacity:0}60%{opacity:.9}100%{opacity:1}}
+@keyframes shadeOut{0%{opacity:1}40%{opacity:.8}100%{opacity:0}}
+/* 手機：單頁翻 */
+.flipper.one{left:0;width:100%;transform-origin:left center}
+.flipper.one.fwd{animation-name:flipF}
+.flipper.one.bwd{transform-origin:left center;transform:rotateY(-180deg);animation-name:flipOneIn}
+@keyframes flipOneIn{from{transform:rotateY(-180deg)}to{transform:rotateY(0)}}
+
+/* 控制列 */
+.book-ctrl{display:flex;justify-content:center;align-items:center;gap:26px;margin:30px 0 4px}
+.rbtn{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--navy2);color:#fff;box-shadow:3px 4px 0 var(--pd);transition:transform .2s,box-shadow .2s,background .2s,opacity .2s}
+.rbtn:hover:not(:disabled){background:var(--acc);transform:translate(2px,2px);box-shadow:1px 2px 0 var(--pd)}
+.rbtn:disabled{opacity:.3;cursor:default}
+.mid{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:190px}
+.dots{display:flex;gap:10px}
+.dots button{width:12px;height:12px;border-radius:50%;border:1.5px solid var(--navy2);background:transparent;padding:0;transition:background .2s,transform .2s}
+.dots button.on{background:var(--navy2);transform:scale(1.15)}
+.nowname{font-size:14px;font-weight:700;letter-spacing:.08em;color:var(--navy2)}
+.autobar{width:150px;height:3px;border-radius:3px;background:rgba(52,67,74,.15);overflow:hidden}
+.autobar i{display:block;height:100%;width:100%;background:var(--acc);transform-origin:left;transform:scaleX(0)}
+.autobar.run i{animation:bar 20s linear forwards}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+
+/* ─────────── 內容：翻頁筆記本 ─────────── */
+.cwrap{position:relative;max-width:1180px;margin:0 auto;padding:54px 24px 80px}
+.deco{position:absolute;left:-10px;top:150px;bottom:80px;width:130px;overflow:hidden;writing-mode:vertical-rl;font-size:118px;font-weight:900;line-height:1;letter-spacing:-.02em;color:var(--pc);opacity:.75;white-space:nowrap;pointer-events:none;user-select:none}
+.c-top{position:relative;text-align:center;margin-bottom:26px}
+.c-eye{font-size:11px;letter-spacing:.3em;color:#8a979b;font-weight:700}
+.eg{display:inline-block;margin-top:10px;padding:10px 28px;border:1.5px solid var(--navy2);border-radius:100px;background:#fff;box-shadow:3px 3px 0 var(--pd);font-size:17px;letter-spacing:.1em;color:var(--navy2)}
+.eg b{color:var(--acc);font-weight:900}
+.notebook{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 64px;margin-left:96px}
+.stack{position:relative;min-height:700px;perspective:2800px;background:var(--paper2);background-image:linear-gradient(90deg,rgba(52,67,74,.10),transparent 28px);border:1px solid var(--edge);border-right:0;border-radius:6px 0 0 6px;box-shadow:6px 8px 0 rgba(52,67,74,.08);transition:height .45s ease}
+.leaf{position:absolute;left:0;top:0;width:100%;padding:38px 46px 46px;background:var(--paper2);background-image:linear-gradient(90deg,rgba(52,67,74,.10),transparent 28px);border-radius:6px 0 0 6px;transform-origin:left center;backface-visibility:hidden;-webkit-backface-visibility:hidden;visibility:hidden}
+.leaf.active{visibility:visible;z-index:1}
+.leaf.turn-out{z-index:3;animation:turnOut .95s cubic-bezier(.5,.05,.25,1) forwards;box-shadow:12px 0 30px rgba(150,130,100,.18)}
+.leaf.turn-in{z-index:3;animation:turnIn .95s cubic-bezier(.5,.05,.25,1) forwards;box-shadow:12px 0 30px rgba(150,130,100,.18)}
+@keyframes turnOut{to{transform:rotateY(-180deg)}}
+@keyframes turnIn{from{transform:rotateY(-180deg)}to{transform:rotateY(0)}}
+.leaf>h2{display:flex;align-items:center;gap:14px;font-size:25px;font-weight:900;color:var(--navy2);padding-bottom:14px;margin:0 0 22px;border-bottom:1px dashed #c8b6b3}
+.leaf>h2 .n{display:grid;place-items:center;width:40px;height:40px;border-radius:3px;background:var(--acc);color:#fff;font-size:14px;font-weight:700;flex:none;letter-spacing:.04em}
+.eg-tag{margin-left:auto;flex:none;padding:5px 16px;border-radius:100px;background:var(--pl);border:1px solid var(--pd);color:#4c4a52;font-size:13px;font-weight:700;letter-spacing:.06em}
+
+/* 分頁籤（右側） */
+.tabs{display:flex;flex-direction:column;position:relative;z-index:4}
+.tab{flex:1;min-height:92px;writing-mode:vertical-rl;text-align:center;letter-spacing:.3em;font-size:15px;font-weight:700;color:#4c5d64;background:var(--pc);border:1px solid rgba(52,67,74,.26);border-left:0;border-radius:0 20px 20px 0;margin-bottom:-1px;padding:12px 0;transition:background .25s,color .25s,margin .2s,box-shadow .25s}
+.tab:hover:not(.on){background:var(--pl);margin-right:-4px}
+.tab.on{background:var(--acc);color:#fff;border-color:rgba(52,67,74,.35);margin-left:-1px;box-shadow:3px 3px 0 rgba(52,67,74,.14)}
+
+/* 內頁元素 */
+.leaf .ctxbox{background:#fff;border:1px solid #e0d5c8;border-radius:3px;padding:20px 26px;box-shadow:3px 4px 0 rgba(52,67,74,.06)}
+.leaf .ctxbox li{position:relative;padding-left:20px;margin:8px 0}
+.leaf .ctxbox li:before{content:"";position:absolute;left:2px;top:.8em;width:8px;height:8px;border-radius:50%;background:var(--pd)}
+.leaf .tile,.leaf .tc,.leaf .q{background:#fff;border:1px solid #e0d5c8;border-radius:3px;box-shadow:3px 4px 0 rgba(52,67,74,.06)}
+.leaf .tile .k,.leaf .tc h3{color:var(--acc)}
+.leaf .tc{border-left:5px solid var(--pd)}
+.leaf .cards2 .tc:nth-child(2n){border-left-color:var(--navy2)}
+.leaf .tc ul li:before{background:var(--pd)}
+.leaf .quote{background:var(--pl);border-radius:3px;border:1px solid var(--pd);color:var(--ink2)}
+.leaf .quote:before{color:var(--acc)}
+.leaf .lbl{color:var(--acc)}
+.leaf .pc>div{background:#fff;border:1px solid #e0d5c8;border-radius:3px;box-shadow:3px 4px 0 rgba(52,67,74,.06)}
+.leaf .pc .good{border-top:5px solid var(--pd)}
+.leaf .pc .bad{border-top:5px solid var(--navy2)}
+.leaf .expect{background:var(--navy2);border-radius:3px}
+.leaf .extra{background:#fff;border:1px solid #e0d5c8;border-radius:3px}
+.leaf .extra li:before{background:var(--pd)}
+
+/* 光譜＋評分 */
+.leaf .spec{background:#fff;border:1px solid #e0d5c8;border-radius:3px;box-shadow:3px 4px 0 rgba(52,67,74,.06);padding:22px 30px 20px;margin-bottom:8px}
+.leaf .spec .lbl small{font-weight:500;color:#8a979b;letter-spacing:.06em}
+.leaf .track{background:linear-gradient(90deg,var(--pl),var(--pd));margin:58px 44px 50px}
+.leaf .track .nd{border-color:var(--navy2)}
+.leaf .track .you{background:var(--acc);transition:left .8s cubic-bezier(.3,.8,.3,1)}
+.leaf .track .you span{background:var(--navy2);border-radius:100px}
+.dims{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:6px}
+.dim{position:relative;display:flex;flex-direction:column;gap:3px;padding:12px 12px 12px;border:1.5px dashed #c9c4bb;border-radius:3px;background:#faf8f3;color:#8a979b}
+.dim i{font-style:normal;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1.5px solid #c9c4bb;font-size:13px;font-weight:700;margin-bottom:2px}
+.dim b{font-size:14px;color:#6b7475}
+.dim span{font-size:12px;line-height:1.55}
+.dim em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.05em;margin-top:auto;padding-top:4px}
+.dim.on{background:var(--pl);border:1.5px solid var(--pd);color:#4c4a52}
+.dim.on i{background:var(--acc);border-color:var(--acc);color:#fff}
+.dim.on b{color:var(--navy2)}
+.dim.on em{color:var(--acc)}
+.rule{margin-top:12px;font-size:12.5px;color:#8a979b;text-align:right;letter-spacing:.04em}
+.og{font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--navy2);margin:30px 0 12px;display:flex;align-items:center;gap:10px}
+.og:before{content:"";width:22px;height:3px;background:var(--acc);border-radius:3px}
+.obs3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.obs{position:relative;background:#fff;border:1px solid #e0d5c8;border-radius:3px;box-shadow:3px 4px 0 rgba(52,67,74,.06);padding:50px 20px 20px}
+.obs .oidx{position:absolute;left:18px;top:14px;font-size:13px;font-weight:700;letter-spacing:.14em;color:#b6bcc0}
+.obs .otag{position:absolute;right:12px;top:12px;max-width:calc(100% - 66px);padding:4px 14px;border-radius:100px;background:var(--pc);border:1px solid var(--pd);color:#3d3a42;font-size:12.5px;font-weight:700;letter-spacing:.05em;line-height:1.5}
+.obs p{font-size:14.5px;line-height:1.85;color:#394d59}
+
+/* ─────────── 手機 ─────────── */
+@media(max-width:860px){
+  .bookwrap{padding:26px 14px 4px}
+  .book-cover{padding:10px}
+  .book{grid-template-columns:1fr;height:auto;min-height:560px}
+  .pg-l{display:none}
+  .pg-r{border-radius:3px}
+  .pg-r{background-image:linear-gradient(transparent 31px,rgba(183,121,145,.07) 32px);background-size:100% 32px}
+  .spine{display:none}
+  .pg{padding:24px 20px 18px}
+  .pg-r .pg-head{display:block}
+  .polaroid{flex:none;height:320px;margin:16px auto 14px}
+  .say{overflow:visible}
+  .pg .bubble{font-size:14.5px}
+  .rbtn{width:48px;height:48px}
+  .book-ctrl{gap:16px}
+  .cwrap{padding:36px 14px 60px}
+  .deco{display:none}
+  .notebook{grid-template-columns:1fr;margin-left:0}
+  .tabs{flex-direction:row;overflow-x:auto;order:-1;scrollbar-width:none;padding-right:2px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:none;min-height:0;writing-mode:horizontal-tb;letter-spacing:.08em;font-size:13.5px;padding:10px 14px;border:1px solid rgba(52,67,74,.26);border-bottom:0;border-radius:14px 14px 0 0;margin:0 3px 0 0;white-space:nowrap}
+  .tab:hover:not(.on){margin-right:3px}
+  .tab.on{margin-left:0}
+  .stack{min-height:420px;border-right:1px solid var(--edge);border-radius:0 6px 6px 6px}
+  .leaf{padding:26px 18px 30px;border-radius:0 6px 6px 6px}
+  .leaf>h2{font-size:20px;flex-wrap:wrap}
+  .eg-tag{margin-left:0}
+  .dims{grid-template-columns:1fr 1fr}
+  .obs3{grid-template-columns:1fr}
+  .leaf .track{margin:58px 26px 50px}
+  .eg{font-size:15px;padding:8px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .flipper,.leaf.turn-out,.leaf.turn-in{animation-duration:.01s!important}
+  .autobar.run i{animation:none}
+}
+
+/* v2 修正 */
+.detail{min-height:0!important}
+.detail .foot{max-width:none;margin:0}
+.tab{white-space:nowrap;letter-spacing:.16em;font-size:14.5px;padding:10px 0;min-height:108px}
+.stack{min-height:760px}
+@media(max-width:860px){.tab{letter-spacing:.06em}.stack{min-height:420px}}
+
+.masthead-inner{justify-content:flex-end}
+@media(max-width:760px){.masthead-inner{align-items:flex-start;padding:12px 18px}}
+.obs p+p{margin-top:10px}
+.obs .oidx{letter-spacing:.08em;color:#8a979b}
+
+</style>
+</head><body>
+<div class="masthead"><div class="masthead-inner">
+<nav aria-label="時期導覽" class="era-nav">
+<button class="sticker home-sticker" data-home="1" type="button">HOME</button>
+<button class="sticker s-blue" data-open="p1" type="button">1937–1988</button>
+<button class="sticker s-pink" data-open="p2" type="button">1989–2009</button>
+<button class="sticker s-purple" data-open="p3" type="button">2010–2019</button>
+<button class="sticker s-green" data-open="p4" type="button">2020–NOW</button>
+</nav>
+</div></div>
+<div id="home">
+<header class="hero"><div class="wrap">
+<div class="eyebrow">APC Final Project </div>
+<h1>迪士尼公主<br/>怎麼塑造<em>女性</em>？</h1>
+<p class="lead">影視作品是面鏡子，映照出了現實社會的不同面貌，但也時常透過符號、影像或記憶重新呈現、代表某種事物。「迪士尼公主」作為時間跨度長、文化影響力大之文本，在討論「女性主義演變」時極具代表性...</p>
+<div class="stats">
+<div><b>4</b><span>個時期</span></div>
+<div><b>10</b><span>部公主作品</span></div>
+<div><b>84</b><span>年的時間跨度</span></div>
+</div>
+<button class="cta" id="cta" type="button">開始探索 ↓</button>
+</div></header>
+<section class="explore" id="explore">
+<div class="wrap">
+<div class="sec-head">
+<div><h2>進入公主檔案室！</h2><p>童話對女性的再現，往往反映出不同時代對女性的期待。點擊檔案夾，開啟「女性主義」探索之旅～</p></div>
+</div>
+<div class="tl"><button type="button"><i></i><span>1937–1988</span></button><button type="button"><i></i><span>1989–2009</span></button><button type="button"><i></i><span>2010–2019</span></button><button type="button"><i></i><span>2020–至今</span></button></div>
+</div>
+<div aria-label="四個時期檔案夾" class="car folder-stack" id="car">
+<button aria-label="開啟第一時期檔案夾" class="pcard folder" data-open="p1" data-p="1">
+<span class="folder-tab">PERIOD 01</span>
+<span class="folder-year">1937–1988</span><span class="folder-title">傳統女性形象</span>
+<span class="folder-note">溫順、等待拯救與婚姻歸宿</span>
+<span class="folder-photos"><span class="folder-photo photo-snow"><img alt="白雪公主" src="images/snow.jpg"/></span><span class="folder-photo photo-cinderella"><img alt="灰姑娘" src="images/cinderella.jpg"/></span></span>
+<span class="folder-action"></span>
+</button>
+<button aria-label="開啟第二時期檔案夾" class="pcard folder" data-open="p2" data-p="2">
+<span class="folder-tab">PERIOD 02</span>
+<span class="folder-year">1989–2009</span><span class="folder-title">女性自主意識萌芽</span>
+<span class="folder-note">開始主動追求，也仍受婚姻框架影響</span>
+<span class="folder-photos"><span class="folder-photo photo-ariel"><img alt="愛麗兒" src="images/ariel.jpg"/></span><span class="folder-photo photo-mulan"><img alt="花木蘭" src="images/mulan.jpg"/></span></span>
+<span class="folder-action"></span>
+</button>
+<button aria-label="開啟第三時期檔案夾" class="pcard folder" data-open="p3" data-p="3">
+<span class="folder-tab">PERIOD 03</span>
+<span class="folder-year">2010–2019</span><span class="folder-title">女性自主與多元價值</span>
+<span class="folder-note">自我認同、姊妹情誼與多元主體</span>
+<span class="folder-photos"><span class="folder-photo photo-rapunzel"><img alt="梅莉達" src="images/merida.jpg"/></span><span class="folder-photo photo-elsa"><img alt="艾莎與安娜" src="images/elsa_anna.jpg"/></span></span>
+<span class="folder-action"></span>
+</button>
+<button aria-label="開啟第四時期檔案夾" class="pcard folder" data-open="p4" data-p="4">
+<span class="folder-tab">PERIOD 04</span>
+<span class="folder-year">2020–至今</span><span class="folder-title">多元身分與自我認同</span>
+<span class="folder-note">女性成為敘事與行動的主體</span>
+<span class="folder-photos"><span class="folder-photo photo-raya"><img alt="拉雅與納馬麗" src="images/raya_namaari.jpg"/></span></span>
+<span class="folder-action"></span>
+</button>
+</div>
+<p class="hint">點擊任一個檔案夾，翻開該時期的公主檔案</p>
+</section>
+<section class="band">
+<div class="wrap">
+<div class="sec-head"><div><h2>分析公主的五個面向</h2><p>為了歸納與分析不同時期公主的限制與突破，我們選擇用五個面向來檢視公主的生命歷程</p></div></div>
+<div class="fw"><div><b>外貌形象</b><span>女性是否受到美貌、身材等標準限制？</span></div><div><b>行動能力</b><span>女性是等待拯救，還是主動解決問題？</span></div><div><b>愛情觀</b><span>愛情與婚姻等傳統價值，是否仍是女性「幸福」的核心？</span></div><div><b>社會角色</b><span>女性是否能擁有職業、權力與領導地位？</span></div><div><b>人際關係</b><span>女性與男性、家庭及其他女性關係的呈現形式</span></div></div>
+</div>
+</section>
+<section class="band pink">
+<div class="wrap">
+<div class="sec-head"><div><h2>女性主義理論工具</h2><p>從不同時代與角度的理論中，讓我們不禁思考女性是如何被建構的...</p></div></div>
+<div class="theories"><article class="theory"><div class="n">視角 01</div><h3>「他者」與附屬品</h3>
+<div class="who">西蒙娜．德．波伏娃</div><p>波伏娃在《第二性》指出：男性是「主體」，女性則是相對於男性的「他者」。她認為女性之所以處於從屬地位，並非生理決定，而是社會透過神話、文學、教育與家庭角色，讓女性內化「順從、等待、以男性為中心」的價值觀。</p>
+<div class="see">對應角色：貝兒</div></article><article class="theory"><div class="n">視角 02</div><h3>男性凝視與被觀看的客體</h3>
+<div class="who">蘿拉．莫爾維</div><p>莫爾維透過把佛洛伊德的「窺看癖」引入電影分析，提出著名的「男性凝視」概念。她指出主流敘事電影是透過拍攝者、觀眾、銀幕中人物（男主角）的視角，將女性建構成「被展示的奇觀」</p>
+<div class="see">對應角色：愛麗兒、茉莉</div></article><article class="theory"><div class="n">視角 03</div><h3>女性失語</h3>
+<div class="who">朱莉婭．克里斯蒂娃</div><p>克里斯蒂娃指出，女性若想進入男性把持的話語體系，要不是借用男性的口吻，就是陷入沉默與異常的語言。《小美人魚》中愛麗兒交出聲音、改以肢體迎合王子的敘事，正是女性失語的範例之一。</p>
+<div class="see">對應角色：愛麗兒</div></article><article class="theory"><div class="n">視角 04</div><h3>家庭勞動與經濟依附</h3>
+<div class="who">馬克思主義女性主義、伍爾夫、易普生</div><p>「女人如果打算寫小說，她必須要有錢，還有一間自己的房間。」 傳統社會將家務勞動視為女性的「天職」，而非有價值的勞動。當女性的時間全被無償家務佔據，既無法累積資本，也沒有屬於自己的空間，且神話與童話中女性的受苦、受虐與順從，總是被安排以結婚作為最終的獎賞，用以規訓女孩接受這種從屬地位。
+</p>
+<div class="see">對應角色：白雪公主</div></article></div>
+</div>
+</section>
+<footer class="foot"><div class="wrap">
+<p><b>資料來源</b>：小組整理文件（公主分析報告、書籍摘要、〈女性的世界史〉整理）。文字已重新編排並統一語氣，圖片版權屬原權利人。</p>
+</div></footer>
+</div>
+
+
+<div class="detail" data-p="1" hidden="" id="detail-snow">
+<div class="topbar"><div class="wrap">
+<button class="back" data-home="" type="button">← 回到四個時期</button>
+<span class="crumb">第 1 時期 ・ <b>1937–1988 傳統女性形象</b></span>
+</div></div><div class="pn era-switch"><button disabled="disabled" type="button"><small>← 同時期上一位</small><b>已是第一位</b></button><button class="next" data-open="cinderella" type="button"><small>同時期下一位 →</small><b>灰姑娘</b></button></div>
+<section class="dhero" data-p="1"><div class="wrap">
+<div aria-label="白雪公主" class="portrait ph" role="img"><img alt="白雪公主" class="portrait-img" src="images/snow.jpg"/><span class="mono">白</span><span class="ph-sub">Snow White</span></div>
+<div class="head">
+<div class="ep">1937 ・ 《白雪公主和七個小矮人》</div>
+<h1>白雪公主</h1>
+<div class="en">Snow White</div>
+<div class="chips"><span class="chip">靠做家務換取收留的天真少女</span><span class="chip">傳統女性形象</span></div>
+<div class="chat"><div class="msg"><div class="who">白雪公主</div><div class="bubble">大家都說我長得像個孩子，臉圓圓短短的，眼睛大得占了三分之一的臉。我塗淺紫色眼影、大片腮紅，嘴唇紅紅的，頭髮是秀蘭·鄧波兒那種短捲髮。我穿改良式宮廷禮服，別人看我，總說我一臉天真無辜。我不太懂得拒絕別人，別人要我做什麼，我通常就做了。森林裡的小動物願意靠近我，我拿起掃把，小鳥就啣著布飛過來，松鼠用大尾巴替我掃蜘蛛網，家務對我來說從來不是什麼難事。
+</div></div><div class="msg"><div class="who">白雪公主</div><div class="bubble">但是好景不常，當繼母魔鏡誰是世界上最美的女人時，魔鏡說是我，她就派獵人把我帶進森林裡想要殺死我。不過獵人下不了手，放我逃進森林。我一個人在黑森林裡奔跑，是那些小動物替我找到小矮人的屋子。屋子裡髒得不像話，我帶著牠們擦地板、洗碗，那間屋子在歌聲裡一點一點亮起來。可皇后沒有放過我，她變身成老婆婆，拿著毒蘋果來找我...
+</div></div><div class="msg"><div class="who">白雪公主</div><div class="bubble">後來我醒了過來，大家都說是王子的真愛之吻喚醒了我，我想他就是我的真命天子了! 我嫁給他，走進城堡，以家庭為歸宿，從此過著幸福快樂的生活。
+</div></div></div>
+</div>
+</div></section>
+<div class="dbody"><div class="wrap">
+<nav aria-label="分類" class="snav"><div class="cap">CONTENTS</div><a href="#snow-s1"><b>01</b>基本資料</a><a href="#snow-s2"><b>02</b>媒體呈現的女性特質</a><a href="#snow-s3"><b>03</b>五個面向分析</a><a href="#snow-s4"><b>04</b>媒體評價</a><a href="#snow-s5"><b>05</b>我們的觀察</a><a href="#snow-s6"><b>06</b>資料來源</a><hr/></nav>
+<main><div class="ctx"><div class="cap">這個時期的時代背景 ・ 1937–1988 傳統女性形象</div><ul><li>1930 年代的美國處於經濟大蕭條，社會渴望充滿真善美的影片。</li><li>二戰後，女性從戰時工廠退回家庭，社會期待她們當「幸福家庭主婦」、靠浪漫婚姻得到救贖。</li><li>第一次女性主義浪潮期間，全美僅約 39% 的女性參與社會工作。</li><li>1960 年代初第二波女性主義興起；《睡美人》（1959）票房失利後，公主系列沉寂了近 30 年。</li></ul></div><section class="sec" id="snow-s1"><h2><span class="n">01</span>基本資料</h2><div class="tiles"><div class="tile"><div class="k">人物名稱</div><div class="v">白雪公主（Snow White）</div></div><div class="tile"><div class="k">所屬作品</div><div class="v">《白雪公主和七個小矮人》（1937），改編自德國格林童話</div></div><div class="tile"><div class="k">出現年代</div><div class="v">1937 年，迪士尼的第一位公主（早期古典轉型前期）</div></div><div class="tile"><div class="k">國家與文化背景</div><div class="v">中世紀歐美古典童話，白人背景</div></div><div class="tile"><div class="k">媒體類型</div><div class="v">迪士尼首部動畫長片電影</div></div><div class="tile"><div class="k">形象屬性</div><div class="v">迪士尼動畫螢幕公主（虛構形象）</div></div></div></section><section class="sec" id="snow-s2"><h2><span class="n">02</span>媒體呈現的女性特質</h2><div class="cards2"><div class="tc"><h3>外貌與身體形象</h3><p>臉型短圓，眼睛占臉部三分之一；淺紫色眼影、杏仁眼、大眼仁、尖細的眉毛、大片腮紅與紅唇；秀蘭．鄧波式短髮，表情幼態無辜；穿著改良式宮廷禮服。</p></div><div class="tc"><h3>性格與道德特質</h3><p>天真單純、善良無辜、脾氣軟弱、缺乏反抗精神。</p></div><div class="tc"><h3>家庭／愛情／職業角色</h3><p>沒有社會職業，活動範圍侷限在家庭內部，以家務（掃把、擀麵棍）換取生存；唱〈Some Day My Prince Will Come〉，理想寄託在王子的拯救上。</p></div><div class="tc"><h3>理想與人生目標</h3><p>獲得王子的真愛之吻，過上城堡裡的幸福生活。</p></div></div></section><section class="sec" id="snow-s3"><h2><span class="n">03</span>五個面向分析</h2><div class="cards2"><div class="tc"><h3>外貌形象</h3><p>白雪公主以年輕、嬌小、天真無邪的外貌呈現，服裝與妝容強調傳統童話公主的柔美形象。</p></div><div class="tc"><h3>行動能力</h3><p>她能在危險中逃入森林、尋找庇護，也能主動整理小矮人的住處；但面對皇后時缺乏辨識與抵抗危機的能力。</p></div><div class="tc"><h3>愛情觀</h3><p>故事以王子的真愛之吻作為甦醒關鍵，最後以婚姻作為幸福結局，愛情仍是她人生的重要歸宿。</p></div><div class="tc"><h3>社會角色</h3><p>她從被追殺的公主成為小矮人家中的照顧者，家務與溫柔服務是故事賦予她的重要角色。</p></div><div class="tc"><h3>人際關係</h3><p>她與森林動物、小矮人建立互助關係；與王子的關係則以浪漫愛情和婚姻收束。</p></div></div></section><section class="sec" id="snow-s4"><h2><span class="n">04</span>媒體評價</h2>
+<div class="quote"><div class="lbl">當時的媒體與大眾怎麼說</div><p>1930 年代的美國籠罩在經濟大蕭條的陰影下，社會迫切需要一部充滿真善美的影片來慰藉人心。1937 年《白雪公主》上映，光在美國國內就拿下 800 多萬美元票房，被各階層奉為完美典範。</p></div>
+<div class="pc">
+<div class="good"><div class="lbl">肯定</div><p>大眾肯定她的美貌、純真與賢惠。</p></div>
+<div class="bad"><div class="lbl">批評</div><p>媒體與後世學者批評她缺乏謀生技能、只能靠做家務換取生存，強化了女性天真、脆弱與白日夢的形象。</p></div>
+</div>
+<div class="expect"><div class="lbl">反映的性別期待</div><p>完整反映 1930 年代美國社會對女性「賢妻良母」與善惡二元道德規範的傳統期待。</p></div>
+<details class="extra" open=""><summary>製作與票房</summary><ul><li>製作歷時三年，動畫師從幾個人擴編到 750 人；預算從 50 萬美元飆升到 140 萬美元（約為當時真人電影的兩倍），靠向銀行貸款完成。</li><li>首映票房 800 多萬美元，不僅讓公司轉虧為盈，也獨力支撐了這間全男性員工的公司，開發《幻想曲》（1940）與《木偶奇遇記》（1940）。</li></ul></details></section><section class="sec" id="snow-s5"><h2><span class="n">05</span>我們的觀察</h2>
+<div class="spec">
+<div class="lbl">女性自主性程度光譜</div>
+<div class="track"><span class="nd" style="left:0%"></span><span class="lb" style="left:0%">自主性較低</span><span class="nd" style="left:50%"></span><span class="lb" style="left:50%">自主性中等</span><span class="nd" style="left:100%"></span><span class="lb" style="left:100%">自主性較高</span><span class="you" style="left:28%"><span>白雪公主</span></span></div>
+<div class="ml">自主性程度：約 28%</div>
+</div><div class="cards2"><div class="tc"><h3>我們的想法</h3><p>白雪公主的自主性主要表現在逃離追殺、尋找安全處所，以及主動與小矮人共同生活。她具有一定的生活能力與人際互助能力，但故事中的關鍵危機仍由他人解決，結局也回到王子婚姻，因此整體自主性偏低。</p></div><div class="tc"><h3>他人的經驗</h3><p>從故事其他角色的互動來看，森林動物與小矮人提供她實際支持，使她能在陌生環境中生活。觀眾也能看見她的善意與合作能力，但這些支持並未完全轉化為她獨立處理重大危機的力量。</p></div></div></section><section class="sec" id="snow-s6"><h2><span class="n">06</span>資料來源</h2><div class="src">
+<div class="tc"><h3>電影片段／場景</h3><ul><li>白雪在七個小矮人家打掃、做飯</li><li>吃下毒蘋果昏迷後，等待王子的真愛之吻醒來</li></ul></div>
+<div class="tc"><h3>學術文獻</h3><ul><li>田雨卉 (2022)</li><li>陳麗 (2020)</li><li>張欣然 &amp; 孫心乙 (2023)</li><li>邵佰策 (2025)</li><li>譚默涵 (2017)</li></ul></div>
+<div class="tc"><h3>書籍補充</h3><p>Jack Zipes〈打破迪士尼魔咒〉（Breaking the Disney Spell）及書中引述之研究（小組書籍摘要）</p></div>
+</div></section></main>
+</div></div>
+<footer class="foot"><div class="wrap"><p><b>APC Final Project G6</b> ・ 迪士尼公主的女性形象變遷</p></div></footer>
+</div>
+
+<div class="detail" data-p="1" hidden="" id="detail-p1" data-example="白雪公主">
+<div class="topbar"><div class="wrap">
+<button class="back" data-home="" type="button">← 回到四個時期</button>
+<span class="crumb">第 1 時期 ・ <b>1937–1988 傳統女性形象</b></span>
+</div></div>
+<section class="bookwrap" aria-label="1937–1988 公主檔案">
+<div class="book-cover"><div class="book"><div class="pg pg-l"></div><div class="spine"></div><div class="pg pg-r"></div></div></div>
+<div class="book-ctrl">
+<button aria-label="上一位公主" class="rbtn prev" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="mid"><div class="dots"></div><div class="nowname"></div><div class="autobar"><i></i></div></div>
+<button aria-label="下一位公主" class="rbtn next" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</section>
+<div class="slides" hidden=""><article class="slide" data-id="snow" data-name="白雪公主">
+<div class="sl-l"><div class="pg-head"><div class="ep">1937 ・ 《白雪公主和七個小矮人》</div><h1>白雪公主</h1><div class="en">Snow White</div><div class="chips"><span class="chip">靠做家務換取收留的天真少女</span><span class="chip">傳統女性形象</span></div></div><figure class="polaroid"><img alt="白雪公主" src="images/snow.jpg"/><figcaption>Snow White</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 01</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">大家都說我長得像個孩子，臉圓圓短短的，眼睛大得占了三分之一的臉。我塗淺紫色眼影、大片腮紅，嘴唇紅紅的，頭髮是秀蘭·鄧波兒那種短捲髮。我穿改良式宮廷禮服，別人看我，總說我一臉天真無辜。我不太懂得拒絕別人，別人要我做什麼，我通常就做了。森林裡的小動物願意靠近我，我拿起掃把，小鳥就啣著布飛過來，松鼠用大尾巴替我掃蜘蛛網，家務對我來說從來不是什麼難事。</div></div><div class="msg"><div class="bubble">但是好景不常，當繼母魔鏡誰是世界上最美的女人時，魔鏡說是我，她就派獵人把我帶進森林裡想要殺死我。不過獵人下不了手，放我逃進森林。我一個人在黑森林裡奔跑，是那些小動物替我找到小矮人的屋子。屋子裡髒得不像話，我帶著牠們擦地板、洗碗，那間屋子在歌聲裡一點一點亮起來。可皇后沒有放過我，她變身成老婆婆，拿著毒蘋果來找我...</div></div><div class="msg"><div class="bubble">後來我醒了過來，大家都說是王子的真愛之吻喚醒了我，我想他就是我的真命天子了! 我嫁給他，走進城堡，以家庭為歸宿，從此過著幸福快樂的生活。</div></div></div><div class="folio"><span>白雪公主</span><span>1 / 2</span></div></div>
+</article><article class="slide" data-id="cinderella" data-name="灰姑娘">
+<div class="sl-l"><div class="pg-head"><div class="ep">1950 ・ 《仙履奇緣》</div><h1>灰姑娘（仙蒂）</h1><div class="en">Cinderella</div><div class="chips"><span class="chip">憧憬舞會與幸福婚姻的勤勞繼女</span><span class="chip">傳統女性形象</span></div></div><figure class="polaroid"><img alt="灰姑娘" src="images/cinderella.jpg"/><figcaption>Cinderella</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 01</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">大家都說我是傳統的白人金髮女孩，肌膚蒼白，大家都誇我優雅端莊。我總被繼母和繼姊欺凌、整天做家務...可我從來不是一個人做那些家務的！閣樓裡有兩隻小老鼠，傑克和葛斯，還有一群小鳥。我掃地的時候牠們在旁邊跑，我縫衣服的時候牠們咬著線頭等我。</div></div><div class="msg"><div class="bubble">那天...繼母禁止我去舞會。王子要選妃，全城的女孩都收到了邀請，只有我被留在家裡。我唱〈A Dream Is a Wish Your Heart Makes〉，夢想擺脫現在的日子。傑克和葛斯偷偷溜進繼姊的房間，把被丟掉的絲帶和項鍊搬回來，小鳥替我改出一條裙子。可繼母和繼姊把裙子撕了，把我鎖在閣樓裡。後來仙女教母出現，給了我馬車和禮服，但午夜一到，一切都會消失。</div></div><div class="msg"><div class="bubble">舞會後王子拿著玻璃鞋找到我，玻璃鞋很合腳，我成功與王子相認並且嫁給了他，從此過著幸福婚姻生活。</div></div></div><div class="folio"><span>灰姑娘</span><span>2 / 2</span></div></div>
+</article></div>
+<section class="cwrap">
+<div class="deco" aria-hidden="true">1937–1988</div>
+<div class="c-top"><div class="c-eye">CONTENTS ・ PERIOD 01</div><div class="eg"><span class="eg-text">以 <b class="eg-name">白雪公主</b> 為例</span></div></div>
+<div class="notebook">
+<div class="stack"><article class="leaf active" id="p1-s0" data-i="0"><h2><span class="n">00</span>這個時期的時代背景</h2><div class="ctxbox"><ul><li>1930 年代的美國處於經濟大蕭條，社會渴望充滿真善美的影片。</li><li>二戰後，女性從戰時工廠退回家庭，社會期待她們當「幸福家庭主婦」、靠浪漫婚姻得到救贖。</li><li>第一次女性主義浪潮期間，全美僅約 39% 的女性參與社會工作。</li><li>1960 年代初第二波女性主義興起；《睡美人》（1959）票房失利後，公主系列沉寂了近 30 年。</li></ul></div></article><article class="leaf" id="p1-s1" data-i="1"><h2><span class="n">01</span>基本資料<span class="eg-tag">以 白雪公主 為例</span></h2><div class="tiles"><div class="tile"><div class="k">人物名稱</div><div class="v">白雪公主（Snow White）</div></div><div class="tile"><div class="k">所屬作品</div><div class="v">《白雪公主和七個小矮人》（1937），改編自德國格林童話</div></div><div class="tile"><div class="k">出現年代</div><div class="v">1937 年，迪士尼的第一位公主（早期古典轉型前期）</div></div><div class="tile"><div class="k">國家與文化背景</div><div class="v">中世紀歐美古典童話，白人背景</div></div><div class="tile"><div class="k">媒體類型</div><div class="v">迪士尼首部動畫長片電影</div></div><div class="tile"><div class="k">形象屬性</div><div class="v">迪士尼動畫螢幕公主（虛構形象）</div></div></div></article><article class="leaf" id="p1-s2" data-i="2"><h2><span class="n">02</span>媒體呈現的女性特質<span class="eg-tag">以 白雪公主 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌與身體形象</h3><p>臉型短圓，眼睛占臉部三分之一；淺紫色眼影、杏仁眼、大眼仁、尖細的眉毛、大片腮紅與紅唇；秀蘭．鄧波式短髮，表情幼態無辜；穿著改良式宮廷禮服。</p></div><div class="tc"><h3>性格與道德特質</h3><p>天真單純、善良無辜、脾氣軟弱、缺乏反抗精神。</p></div><div class="tc"><h3>家庭／愛情／職業角色</h3><p>沒有社會職業，活動範圍侷限在家庭內部，以家務（掃把、擀麵棍）換取生存；唱〈Some Day My Prince Will Come〉，理想寄託在王子的拯救上。</p></div><div class="tc"><h3>理想與人生目標</h3><p>獲得王子的真愛之吻，過上城堡裡的幸福生活。</p></div></div></article><article class="leaf" id="p1-s3" data-i="3"><h2><span class="n">03</span>五個面向分析<span class="eg-tag">以 白雪公主 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌形象</h3><p>白雪公主以年輕、嬌小、天真無邪的外貌呈現，服裝與妝容強調傳統童話公主的柔美形象。</p></div><div class="tc"><h3>行動能力</h3><p>她能在危險中逃入森林、尋找庇護，也能主動整理小矮人的住處；但面對皇后時缺乏辨識與抵抗危機的能力。</p></div><div class="tc"><h3>愛情觀</h3><p>故事以王子的真愛之吻作為甦醒關鍵，最後以婚姻作為幸福結局，愛情仍是她人生的重要歸宿。</p></div><div class="tc"><h3>社會角色</h3><p>她從被追殺的公主成為小矮人家中的照顧者，家務與溫柔服務是故事賦予她的重要角色。</p></div><div class="tc"><h3>人際關係</h3><p>她與森林動物、小矮人建立互助關係；與王子的關係則以浪漫愛情和婚姻收束。</p></div></div></article><article class="leaf" id="p1-s4" data-i="4"><h2><span class="n">04</span>媒體評價<span class="eg-tag">以 白雪公主 為例</span></h2><div class="quote"><div class="lbl">當時的媒體與大眾怎麼說</div><p>1930 年代的美國籠罩在經濟大蕭條的陰影下，社會迫切需要一部充滿真善美的影片來慰藉人心。1937 年《白雪公主》上映，光在美國國內就拿下 800 多萬美元票房，被各階層奉為完美典範。</p></div>
+<div class="pc">
+<div class="good"><div class="lbl">肯定</div><p>大眾肯定她的美貌、純真與賢惠。</p></div>
+<div class="bad"><div class="lbl">批評</div><p>媒體與後世學者批評她缺乏謀生技能、只能靠做家務換取生存，強化了女性天真、脆弱與白日夢的形象。</p></div>
+</div>
+<div class="expect"><div class="lbl">反映的性別期待</div><p>完整反映 1930 年代美國社會對女性「賢妻良母」與善惡二元道德規範的傳統期待。</p></div>
+<details class="extra" open=""><summary>製作與票房</summary><ul><li>製作歷時三年，動畫師從幾個人擴編到 750 人；預算從 50 萬美元飆升到 140 萬美元（約為當時真人電影的兩倍），靠向銀行貸款完成。</li><li>首映票房 800 多萬美元，不僅讓公司轉虧為盈，也獨力支撐了這間全男性員工的公司，開發《幻想曲》（1940）與《木偶奇遇記》（1940）。</li></ul></details></article><article class="leaf" id="p1-s5" data-i="5"><h2><span class="n">05</span>我們的觀察</h2><div class="spec"><div class="lbl">女性自主性程度光譜<small>　同時期公主共同的觀察</small></div>
+<div class="track"><span class="nd" style="left:0%"></span><span class="lb" style="left:0%">自主性較低</span><span class="nd" style="left:50%"></span><span class="lb" style="left:50%">自主性中等</span><span class="nd" style="left:100%"></span><span class="lb" style="left:100%">自主性較高</span><span class="you" data-pos="20" style="left:20%"><span>這個時期</span></span></div>
+<ul class="dims"><li class="dim"><i>—</i><b>外貌形象</b><span>仍以年輕、柔美、天真的外貌為標準</span><em>+0</em></li><li class="dim"><i>—</i><b>行動能力</b><span>關鍵危機多由他人或外力解決</span><em>+0</em></li><li class="dim"><i>—</i><b>愛情觀</b><span>以王子的真愛與婚姻作為歸宿</span><em>+0</em></li><li class="dim"><i>—</i><b>社會角色</b><span>活動範圍以家務與照顧為主</span><em>+0</em></li><li class="dim on"><i>✓</i><b>人際關係</b><span>能與動物、小矮人等夥伴建立互助關係</span><em>+20%</em></li></ul><p class="rule">以五個面向評分，每符合一個面向 +20%。</p></div><h3 class="og">我們的想法</h3><div class="obs3"><div class="obs"><span class="otag">白雪公主</span><p>我覺得白雪公主也並非想像中的那麼沒有能力，因為他就算離開城堡後也還是努力找到可以生活的地方、也主動和小矮人示好建立關係。</p><p>只是他的能力大多是做家事、照顧別人，最後是否能改變命運，還是由王子決定。但在白雪公主的故事中，我覺得好像隱隱約約傳遞著「必須一直漂亮、善良又願意付出，才值得得到幸福」的感覺，公主很少表達他的不滿。</p></div><div class="obs"><span class="otag">白雪公主</span><p>我認為白雪公主是一個樂觀、善良，也願意相信他人的人，即使遭遇王后的追殺，不得不離開原本熟悉的城堡，她仍然努力適應新的環境，並找到可以安身的地方。不過，我覺得她有時候過於輕易相信別人，像是幾次都沒有察覺王后的偽裝，讓自己陷入危險。整體來說，她給我的印象是一個單純且善良的人，但也因為這樣的個性，容易忽略周遭潛藏的危險。</p></div><div class="obs"><span class="otag">灰姑娘</span><p>我覺得灰姑娘厲害之處在於他能在被家人不公平對待的情況下，還能堅持自己的願望。她想參加舞會，對我來說也象徵著他想暫時逃離被使喚的生活，真正為自己爭取一件事。</p><p>不過我希望除了舞會以外，她能有更多替自己爭取的機會，不要一直忍耐。</p></div><div class="obs"><span class="otag">灰姑娘</span><p>我認為灰姑娘是一個很有韌性，也懂得珍惜機會的人。即使長期受到繼母和姊姊們不公平的對待，她仍然沒有放棄參加舞會的期待，也沒有因此失去對美好生活的想像。我欣賞她即使身處不理想的環境，依然保有對未來的期待。不過，從故事中也能看出她長期處於被動承受的處境，許多事情都需要透過外在力量才能有所改變。</p></div></div><h3 class="og">他人的經驗</h3><div class="obs3"><div class="obs"><span class="otag">白雪公主・灰姑娘</span><p>一提到迪士尼公主，我會想到的是卡通故事和小時候的回憶，第一個想到的是仙度瑞拉或白雪公主。</p></div><div class="obs"><span class="otag">灰姑娘</span><p>小時候我最想成為的是仙度瑞拉，因為她的故事有一種「天選之人」的感覺，小時候都會希望自己是被選中的那一個。這個角色當然有不少過時的設定，像是好女孩要忍氣吞聲、必須被王子找到才能改變命運、腳小才算美；但我覺得她整體是一個「被看見」的故事，很符合我這種不想出風頭、卻又希望被注意到的亞洲乖乖女個性。</p></div><div class="obs"><span class="otag">整體印象</span><p>我覺得公主故事和生活的連結不大，因為不夠真實，所以當作卡通來看；後來會比較投入，是因為公主們自己有比較強烈的特質。</p></div></div></article><article class="leaf" id="p1-s6" data-i="6"><h2><span class="n">06</span>資料來源<span class="eg-tag">以 白雪公主 為例</span></h2><div class="src">
+<div class="tc"><h3>電影片段／場景</h3><ul><li>白雪在七個小矮人家打掃、做飯</li><li>吃下毒蘋果昏迷後，等待王子的真愛之吻醒來</li></ul></div>
+<div class="tc"><h3>學術文獻</h3><ul><li>田雨卉 (2022)</li><li>陳麗 (2020)</li><li>張欣然 &amp; 孫心乙 (2023)</li><li>邵佰策 (2025)</li><li>譚默涵 (2017)</li></ul></div>
+<div class="tc"><h3>書籍補充</h3><p>Jack Zipes〈打破迪士尼魔咒〉（Breaking the Disney Spell）及書中引述之研究（小組書籍摘要）</p></div>
+</div></article></div>
+<nav aria-label="內容分頁" class="tabs"><button class="tab on" data-go="0" type="button">時代背景</button><button class="tab" data-go="1" type="button">基本資料</button><button class="tab" data-go="2" type="button">女性特質</button><button class="tab" data-go="3" type="button">五個面向</button><button class="tab" data-go="4" type="button">媒體評價</button><button class="tab" data-go="5" type="button">我們的觀察</button><button class="tab" data-go="6" type="button">資料來源</button></nav>
+</div>
+</section>
+<footer class="foot"><div class="wrap"><p><b>APC Final Project G6</b> ・ 迪士尼公主的女性形象變遷</p></div></footer>
+</div>
+<div class="detail" data-p="2" hidden="" id="detail-p2" data-example="愛麗兒">
+<div class="topbar"><div class="wrap">
+<button class="back" data-home="" type="button">← 回到四個時期</button>
+<span class="crumb">第 2 時期 ・ <b>1989–2009 女性自主意識萌芽</b></span>
+</div></div>
+<section class="bookwrap" aria-label="1989–2009 公主檔案">
+<div class="book-cover"><div class="book"><div class="pg pg-l"></div><div class="spine"></div><div class="pg pg-r"></div></div></div>
+<div class="book-ctrl">
+<button aria-label="上一位公主" class="rbtn prev" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="mid"><div class="dots"></div><div class="nowname"></div><div class="autobar"><i></i></div></div>
+<button aria-label="下一位公主" class="rbtn next" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</section>
+<div class="slides" hidden=""><article class="slide" data-id="ariel" data-name="愛麗兒">
+<div class="sl-l"><div class="pg-head"><div class="ep">1989 ・ 《小美人魚》</div><h1>愛麗兒</h1><div class="en">Ariel</div><div class="chips"><span class="chip">渴望陸地世界的叛逆人魚</span><span class="chip">女性自主意識萌芽</span></div></div><figure class="polaroid"><img alt="愛麗兒" src="images/ariel.jpg"/><figcaption>Ariel</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 02</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">大家都說我一頭鮮豔紅髮、碧綠眼睛，渾身是青春活力。我不太聽話，父親說什麼，我偏想試試看另一條路。我叛逆、好奇心旺盛，滿腦子都是冒險。我總能在一堆別人不要的東西裡找到寶貝。人類掉進海底的叉子、菸斗、音樂盒，我一件一件撿回來，藏在一個小洞穴裡。</div></div><div class="msg"><div class="bubble">父親禁止我接觸人類世界。他發現我的洞穴之後，把裡面的東西全毀了，那是我第一次覺得海底再也待不下去。後來我救起落水的王子，愛上他，決定和烏蘇拉交易，用聲音換一雙腿。</div></div><div class="msg"><div class="bubble">我唱著〈Part of Your 最後的危機靠著王子出手解決了，也證明了他是我最終的歸宿，也獲得了父親的理解，我們結婚後留在了陸地，並且生了一個女兒，一家人過著幸福的生活。</div></div></div><div class="folio"><span>愛麗兒</span><span>1 / 4</span></div></div>
+</article><article class="slide" data-id="belle" data-name="貝兒">
+<div class="sl-l"><div class="pg-head"><div class="ep">1991 ・ 《美女與野獸》</div><h1>貝兒</h1><div class="en">Belle</div><div class="chips"><span class="chip">愛讀書、有主見的小鎮女孩</span><span class="chip">女性自主意識萌芽</span></div></div><figure class="polaroid"><img alt="貝兒" src="images/belle.jpg"/><figcaption>Belle</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 02</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">大家都說我棕色頭髮、褐色眼睛，外表端莊，帶著知性氣質。我平常喜歡看書，不太愛跟小鎮上的人打交道。書是我最早的朋友，書裡有比這個小鎮更大的東西，我一直相信這一點。</div></div><div class="msg"><div class="bubble">父親迷了路，走進野獸的城堡，被關了起來。為了拯救父親，我走進城堡與野獸交易，替換了他，成為城堡裡的囚徒。野獸把我關在房間裡，我用藏書室的書頁跟他說話。他讀過的每一本書，讓我逐漸看見他柔軟的內心。可當我的求婚者加斯頓被我拒絕時，他惱羞成怒，還帶人來攻打城堡..</div></div><div class="msg"><div class="bubble">在最後一片花瓣掉落前，我向野獸表白，破除了女巫的詛咒，也讓他變回了王子。最後的最後，我留在了那座一開始囚禁我的城堡，但與先前不同，這次我是自願留在這裡的。</div></div></div><div class="folio"><span>貝兒</span><span>2 / 4</span></div></div>
+</article><article class="slide" data-id="jasmine" data-name="茉莉公主">
+<div class="sl-l"><div class="pg-head"><div class="ep">1992 ・ 《阿拉丁》</div><h1>茉莉公主</h1><div class="en">Princess Jasmine</div><div class="chips"><span class="chip">反抗包辦婚姻的阿格拉巴公主</span><span class="chip">女性自主意識萌芽</span></div></div><figure class="polaroid"><img alt="茉莉公主" src="images/jasmine.jpg"/><figcaption>Princess Jasmine</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 02</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">我是阿格拉巴王國的公主，脾氣不太好，討厭別人替我安排事情，尤其是婚事。宮殿的牆很漂亮，也很厚，我唯一能帶在身邊的，是一隻老虎。拉賈不好馴服，牠會對所有靠近我的人齜牙，只有我摸牠的頭時，牠才肯趴下來。</div></div><div class="msg"><div class="bubble">根據古老的法律規定，公主必須在生日之前嫁給一位王子。那些求婚者我一個也看不上，我喬裝逃出城堡。後來，走進市集那天，我認識了阿拉丁，第一次踩在沒有地毯的地上，第一次不被人叫作公主。然而，國師賈方突然出現，要用神燈奪走王國...</div></div><div class="msg"><div class="bubble">最後我選擇嫁給阿拉丁，我的父親蘇丹修改法律讓我自由選擇對象，阿拉丁繼任了蘇丹之位，一同展開了新的生活。</div></div></div><div class="folio"><span>茉莉公主</span><span>3 / 4</span></div></div>
+</article><article class="slide" data-id="mulan" data-name="花木蘭">
+<div class="sl-l"><div class="pg-head"><div class="ep">1998 ・ 《花木蘭》</div><h1>花木蘭</h1><div class="en">Fa Mulan</div><div class="chips"><span class="chip">代父從軍的女扮男裝英雄</span><span class="chip">女性自主意識萌芽</span></div></div><figure class="polaroid"><img alt="花木蘭" src="images/mulan.jpg"/><figcaption>Fa Mulan</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 02</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">大家都說我吊梢眼、高顴骨、厚嘴唇，聲音低沉沉穩。我坐不住，不喜歡刺繡，腦子裡總在想別的事，也一直在尋找真正的自己。</div></div><div class="msg"><div class="bubble">征兵令來了，我父親沒有兒子，他年紀大了、身體也不好，卻被點名要上戰場。我把頭髮剪了，穿上他的盔甲，在夜裡走進軍營，代父從軍。軍營裡沒有人知道我是女人，我靠著毅力撐過訓練，也靠著腦子活了下來。我對著鏡子唱〈Reflection〉，想證明自己的價值，保護父親與國家。</div></div><div class="msg"><div class="bubble">因為我營救了陛下，他因此率領文武百官向我鞠躬致敬，並贈予我代表榮耀的皇帝玉佩與單于之劍。但為了陪伴年邁的父母，我還是選擇辭官返鄉，李翔將軍也發現自己對我的感情，我們終於互通心意，並且定下了婚約。</div></div></div><div class="folio"><span>花木蘭</span><span>4 / 4</span></div></div>
+</article></div>
+<section class="cwrap">
+<div class="deco" aria-hidden="true">1989–2009</div>
+<div class="c-top"><div class="c-eye">CONTENTS ・ PERIOD 02</div><div class="eg"><span class="eg-text">以 <b class="eg-name">愛麗兒</b> 為例</span></div></div>
+<div class="notebook">
+<div class="stack"><article class="leaf active" id="p2-s0" data-i="0"><h2><span class="n">00</span>這個時期的時代背景</h2><div class="ctxbox"><ul><li>1980 年代末起，第三次女性主義浪潮興起，呼應第二波對私人與公共生活性別模式的批判。</li><li>社會希望女性突破傳統約束，但仍保留浪漫婚姻歸宿的折衷期待。</li><li>在黑人民權運動與全球化推動下，迪士尼打破單一白人種族限制，引入非歐美種族的公主。</li><li>迪士尼開始在角色中融入時代精神，但受商業考量，結局仍需回到社會期待的婚俗規範。</li></ul></div></article><article class="leaf" id="p2-s1" data-i="1"><h2><span class="n">01</span>基本資料<span class="eg-tag">以 愛麗兒 為例</span></h2><div class="tiles"><div class="tile"><div class="k">人物名稱</div><div class="v">愛麗兒（Ariel）</div></div><div class="tile"><div class="k">所屬作品</div><div class="v">《小美人魚》（1989），改編自安徒生童話《海的女兒》</div></div><div class="tile"><div class="k">出現年代</div><div class="v">1989 年（中期轉型期開端）</div></div><div class="tile"><div class="k">國家與文化背景</div><div class="v">海底人魚王國與歐洲沿海王國</div></div><div class="tile"><div class="k">媒體類型</div><div class="v">迪士尼長篇動畫電影</div></div><div class="tile"><div class="k">形象屬性</div><div class="v">迪士尼動畫螢幕公主（虛構形象）</div></div></div></article><article class="leaf" id="p2-s2" data-i="2"><h2><span class="n">02</span>媒體呈現的女性特質<span class="eg-tag">以 愛麗兒 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌與身體形象</h3><p>鮮豔紅髮、碧眼，具備青春活力與熱帶色彩。</p></div><div class="tc"><h3>性格與道德特質</h3><p>叛逆勇敢、好奇心強、充滿冒險精神，渴望探索外界。</p></div><div class="tc"><h3>家庭／愛情／職業角色</h3><p>人魚王國的小公主，追求個人自由；唱〈Part of Your World〉，展現對陸地的嚮往。</p></div><div class="tc"><h3>理想與人生目標</h3><p>擺脫父親的約束，前往陸地世界生活，並追求所愛的人。</p></div></div></article><article class="leaf" id="p2-s3" data-i="3"><h2><span class="n">03</span>五個面向分析<span class="eg-tag">以 愛麗兒 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌形象</h3><p>鮮紅長髮、碧綠魚尾與青春活力構成鮮明外貌，呈現好奇、自由且具有吸引力的少女形象。</p></div><div class="tc"><h3>行動能力</h3><p>她主動探索人類世界、收藏物品並救起王子，也自行與烏蘇拉交易；但交易使她失去聲音，後續危機仍仰賴他人協助。</p></div><div class="tc"><h3>愛情觀</h3><p>對人類世界的嚮往與對艾瑞克的愛交織在一起，並以與王子結婚、留在陸地作為故事結局。</p></div><div class="tc"><h3>社會角色</h3><p>她原本是海底王國的公主與國王之女，最後離開海洋、進入人類社會，角色轉變由個人選擇與婚姻共同推動。</p></div><div class="tc"><h3>人際關係</h3><p>她與父親因價值觀不同而衝突，也有小比目魚、賽巴斯丁等朋友支持；與艾瑞克的關係成為故事主線之一。</p></div></div></article><article class="leaf" id="p2-s4" data-i="4"><h2><span class="n">04</span>媒體評價<span class="eg-tag">以 愛麗兒 為例</span></h2><div class="quote"><div class="lbl">當時的媒體與大眾怎麼說</div><p>1989 年《小美人魚》上映，打破了 30 年的公主沉寂期，以全新的女性形象出現在銀幕上，備受好評與歡迎。</p></div>
+<div class="pc">
+<div class="good"><div class="lbl">肯定</div><p>大眾與媒體高度肯定她的好奇心、叛逆意識，以及勇敢追夢的能動性。</p></div>
+<div class="bad"><div class="lbl">批評</div><p>學者批評她叛逆的目標，依然是追求一見鍾情的王子，敘事核心並沒有真正擺脫對男性的依賴。</p></div>
+</div>
+<div class="expect"><div class="lbl">反映的性別期待</div><p>反映 1980 年代末社會希望女性突破傳統約束、但仍保留浪漫婚姻歸宿的折衷期待。</p></div>
+<details class="extra" open=""><summary>幕後提案與復興數據</summary><ul><li>1984 年，執行長艾斯納舉辦內部提案「銅鑼秀（Gong Show）」，選中羅恩．克萊門茨的改編案。</li><li>1989 年 11 月上映，美國票房達 8,400 萬美元，結束了沃爾特．迪士尼過世後二十多年的「動畫黑暗期」，也開啟了大量製造少女角色的商業模式。</li></ul></details></article><article class="leaf" id="p2-s5" data-i="5"><h2><span class="n">05</span>我們的觀察</h2><div class="spec"><div class="lbl">女性自主性程度光譜<small>　同時期公主共同的觀察</small></div>
+<div class="track"><span class="nd" style="left:0%"></span><span class="lb" style="left:0%">自主性較低</span><span class="nd" style="left:50%"></span><span class="lb" style="left:50%">自主性中等</span><span class="nd" style="left:100%"></span><span class="lb" style="left:100%">自主性較高</span><span class="you" data-pos="60" style="left:60%"><span>這個時期</span></span></div>
+<ul class="dims"><li class="dim"><i>—</i><b>外貌形象</b><span>外貌仍以符合審美的青春形象為主</span><em>+0</em></li><li class="dim on"><i>✓</i><b>行動能力</b><span>主動探索、交換、逃離宮殿、代父從軍</span><em>+20%</em></li><li class="dim"><i>—</i><b>愛情觀</b><span>結局仍回到婚姻或婚約</span><em>+0</em></li><li class="dim on"><i>✓</i><b>社會角色</b><span>從公主走向軍人，或離開原本的角色</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>人際關係</b><span>能與父親協商，也與同伴建立平等關係</span><em>+20%</em></li></ul><p class="rule">以五個面向評分，每符合一個面向 +20%。</p></div><h3 class="og">我們的想法</h3><div class="obs3"><div class="obs"><span class="otag">愛麗兒</span><p>我喜歡愛麗兒對未知世界勇敢的好奇心，想去陸地生活是原本就對人類世界有很多想像。但她為了追求想要的事物，必須以自己的聲音交換，也導致他是很有想法的人，卻無法親自表達自己的感受，想要自由卻也因此付出很大的代價。</p></div><div class="obs"><span class="otag">愛麗兒</span><p>我覺得愛麗兒是一個充滿好奇心，也勇於探索未知的人。她對人類世界有著許多憧憬，即使那是一個自己並不熟悉的環境，仍然希望能夠親自體驗不同的生活。她對新事物的熱情，以及願意為自己嚮往的生活採取行動的個性在公主們中特別突出。不過，她有時候也容易因為過於憧憬某件事，而忽略背後可能需要付出的代價，像是為了前往陸地，不惜與烏蘇拉交換自己的聲音，這讓我覺得她是一個勇敢，但同時也帶有些許衝動性格的角色。</p></div><div class="obs"><span class="otag">貝兒</span><p>貝兒主動以自己交換父親，並在被囚禁中仍拒絕加斯頓，願意透過相處去理解野獸。她在「選擇伴侶」上展現主見，但故事仍以愛情收尾。</p></div><div class="obs"><span class="otag">茉莉</span><p>動畫版的茉莉公主雖然在外型設定與形象上有別於迪士尼之前塑造的公主，不再膚色白皙，且穿著更加便於行動的褲裝，但還是沒有擺脫傳統敘事，他的訴求還是停留在「婚姻」層面上。不過真人版對此做出了一些改編，不但在遇到困難時不被動等待拯救，形象上也更加野心勃勃，除了逃離包辦的婚姻外，還想繼承蘇丹之位，治理國家。</p></div><div class="obs"><span class="otag">花木蘭</span><p>花木蘭是個觀察情勢、想辦法解決的人，也願意在大家不相信他時繼續行動，率先體現出「能力不應該先被性別決定」</p><p>但相對的他必須先隱藏女生的性別，後來還要立下很大的功勞，才能獲得肯定，假如他今天沒有成為英雄，那麼代父從軍這個選擇，還會被世人所尊敬嗎</p></div><div class="obs"><span class="otag">花木蘭</span><p>我認為花木蘭是一個很有勇氣，也具有責任感的人。為了代替父親從軍，她願意離開原本熟悉的生活，獨自面對陌生的環境與挑戰。而且她並不是一開始就具備所有能力，而是在過程中不斷學習、調整自己，逐漸找到適合自己的方式。她展現的不只是勇氣，還有面對困難時的應變能力與堅持。相較於其他公主，花木蘭在故事中有更多主動做出選擇、改變情勢的時刻，也讓我對她留下比較深刻的印象。</p></div></div><h3 class="og">他人的經驗</h3><div class="obs3"><div class="obs"><span class="otag">愛麗兒</span><p>我最討厭的公主是小美人魚，因為她最「戀愛腦」：為了一個只見過一面的男人，放棄自己很重要的部分，也離開了家人。原版故事裡她甚至為了王子化成泡沫，把無謂的成全與犧牲過度美化。整體來說，我覺得愛麗兒是最不清楚自己在做什麼的公主。</p></div><div class="obs"><span class="otag">貝兒</span><p>貝兒的父親、野獸與城堡裡的夥伴，讓她逐漸看見不同的相處方式。旁人的轉變說明，她的自主需要身邊的人願意讓步。</p></div><div class="obs"><span class="otag">茉莉</span><p>茉莉和樂佩（迪士尼的長髮公主）比較像是我現在會喜歡的角色。她們第一次見到男主角時是適度警戒，而不是一見鍾情，是相處之後才漸漸喜歡上他，也有自己的主見。不過，她們喜歡上男主角，某種程度上是喜歡他的自由灑脫，也就是喜歡上自己被壓抑的那一面。如果她們從小沒有被囚禁、被限制，或許就不會愛上男主角的這些特質，而是學會愛自己。</p></div><div class="obs"><span class="otag">花木蘭</span><p>同袍在不知情下與她並肩作戰，皇帝與百官最後向她鞠躬致敬；而她選擇辭官返鄉陪伴年邁的父母，說明家庭關係仍是她重要的牽絆。</p></div></div></article><article class="leaf" id="p2-s6" data-i="6"><h2><span class="n">06</span>資料來源<span class="eg-tag">以 愛麗兒 為例</span></h2><div class="src">
+<div class="tc"><h3>電影片段／場景</h3><ul><li>演唱〈Part of Your World〉，展示陸地收藏品</li><li>海難中救起亞力克王子</li><li>與烏蘇拉簽下契約，用聲音換雙腿</li></ul></div>
+<div class="tc"><h3>學術文獻</h3><ul><li>田雨卉 (2022)</li><li>邵佰策 (2025)</li><li>張欣然 &amp; 孫心乙 (2023)</li><li>譚默涵 (2017)</li></ul></div>
+<div class="tc"><h3>書籍補充</h3><p>Jack Zipes〈打破迪士尼魔咒〉（Breaking the Disney Spell）及書中引述之研究（小組書籍摘要）</p></div>
+</div></article></div>
+<nav aria-label="內容分頁" class="tabs"><button class="tab on" data-go="0" type="button">時代背景</button><button class="tab" data-go="1" type="button">基本資料</button><button class="tab" data-go="2" type="button">女性特質</button><button class="tab" data-go="3" type="button">五個面向</button><button class="tab" data-go="4" type="button">媒體評價</button><button class="tab" data-go="5" type="button">我們的觀察</button><button class="tab" data-go="6" type="button">資料來源</button></nav>
+</div>
+</section>
+<footer class="foot"><div class="wrap"><p><b>APC Final Project G6</b> ・ 迪士尼公主的女性形象變遷</p></div></footer>
+</div>
+<div class="detail" data-p="3" hidden="" id="detail-p3" data-example="艾莎與安娜">
+<div class="topbar"><div class="wrap">
+<button class="back" data-home="" type="button">← 回到四個時期</button>
+<span class="crumb">第 3 時期 ・ <b>2010–2019 女性自主與多元價值</b></span>
+</div></div>
+<section class="bookwrap" aria-label="2010–2019 公主檔案">
+<div class="book-cover"><div class="book"><div class="pg pg-l"></div><div class="spine"></div><div class="pg pg-r"></div></div></div>
+<div class="book-ctrl">
+<button aria-label="上一位公主" class="rbtn prev" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="mid"><div class="dots"></div><div class="nowname"></div><div class="autobar"><i></i></div></div>
+<button aria-label="下一位公主" class="rbtn next" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</section>
+<div class="slides" hidden=""><article class="slide" data-id="merida" data-name="梅莉達">
+<div class="sl-l"><div class="pg-head"><div class="ep">2012 ・ 《勇敢傳說》</div><h1>梅莉達</h1><div class="en">Princess Merida</div><div class="chips"><span class="chip">拒絕聯姻、掌握命運的紅髮公主</span><span class="chip">女性自主與多元價值</span></div></div><figure class="polaroid"><img alt="梅莉達" src="images/merida.jpg"/><figcaption>Princess Merida</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 03</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">嗨！我是梅莉達，來自蘇格蘭高地登布拉克王國的十六歲公主。我這輩子最愛做的事，就是騎著我的黑馬「安格斯」，背上我六歲生日時父王送我的弓箭，奔馳在蘇格蘭一望無際的荒野與森林裡。我的箭術可是百步穿楊！</div></div><div class="msg"><div class="bubble">母親替我安排了三大部落的求婚者，要我從中選一個嫁了。我在比武場上親自射箭，比下三大部落的求婚者。母親把我的弓丟進壁爐的那天，我跑進森林找女巫，想讓她改變母親的想法，結果女巫的魔咒把母親變成了熊。我必須在第二次日出之前破除魔咒，否則母親就再也變不回來。</div></div><div class="msg"><div class="bubble">我唱著〈Touch the 在第二次日出時，我將親手縫補好的家族掛毯披在母親身上，但魔咒並未解除，直到我流淚向母親道歉並傾訴愛意，才真正修補了因驕傲而撕裂的親情羈絆。母親變回人類後，也理解了我的選擇。經過說服，我成功廢除強制聯姻的舊習，改為讓年輕一代自由追求愛情。</div></div></div><div class="folio"><span>梅莉達</span><span>1 / 3</span></div></div>
+</article><article class="slide" data-id="elsa_anna" data-name="艾莎與安娜">
+<div class="sl-l"><div class="pg-head"><div class="ep">2013 ・ 《冰雪奇緣》</div><h1>艾莎</h1><div class="en">Elsa</div><div class="chips"><span class="chip">以姊妹之愛融化冰封的女王與公主</span><span class="chip">女性自主與多元價值</span></div></div><figure class="polaroid"><img alt="艾莎與安娜" src="images/elsa_anna.jpg"/><figcaption>Elsa &amp; Anna</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 03</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">我生下來就有冰雪的魔力，小時候傷過妹妹安娜，精靈說如果我的魔法擊中他人的心臟，便只剩真愛之舉可以挽回。我生怕自己的魔法會再次傷害到他人，因此選擇封閉內心，戴上手套，只有這樣，悲劇才不會再次上演。靈魂才得到解放，也學會接納自己。</div></div><div class="msg"><div class="bubble">加冕典禮那天，我的手套被扯掉，魔法失控，整個王國被冰封。我逃到雪山上，一個人在那裡唱出〈Let It Go〉，多年來的壓抑終於得到了釋放。可安娜找了過來，慌亂之中，我的魔法竟擊中他的心。</div></div><div class="msg"><div class="bubble">在目睹安娜為我犧牲後，終於領悟到「愛」才是控制與收放冰雪魔法的關鍵，從此不再受恐懼束縛，順利為艾倫戴爾解除永冬。</div></div></div><div class="folio"><span>艾莎與安娜</span><span>2 / 3</span></div></div>
+</article><article class="slide" data-id="moana" data-name="莫娜">
+<div class="sl-l"><div class="pg-head"><div class="ep">2016 ・ 《海洋奇緣》</div><h1>莫娜</h1><div class="en">Moana</div><div class="chips"><span class="chip">揚帆出海的酋長繼承人</span><span class="chip">女性自主與多元價值</span></div></div><figure class="polaroid"><img alt="莫娜" src="images/moana.jpg"/><figcaption>Moana</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 03</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">我是酋長圖伊的獨生女，從小被培養為未來的部落領袖。小時候我在海邊護送一隻剛孵化的小海龜順利游向大海，海水自動分開，親自把失落千年的「塔菲緹之心」親手交給了我。</div></div><div class="msg"><div class="bubble">我渴望航向大海，但父親因年輕時失去摯友的創傷，嚴格禁止任何族人跨越珊瑚礁，並要求她留在島上安穩接任酋長。島上生活安穩平靜，直到椰子開始腐爛、漁獲枯竭，半神毛伊千年前偷走「塔菲緹之心」引來黑暗蔓延，若不歸還心臟，部落將面臨滅絕。</div></div><div class="msg"><div class="bubble">我獨自揚帆出海，一路上還以行動激發半神茂伊的鬥志。戰鬥的過程中，我領悟惡魔帖卡正是失去心臟的「塔菲緹」，成功歸還心臟後，我繼承酋長之位，帶領族人航向未知。</div></div></div><div class="folio"><span>莫娜</span><span>3 / 3</span></div></div>
+</article></div>
+<section class="cwrap">
+<div class="deco" aria-hidden="true">2010–2019</div>
+<div class="c-top"><div class="c-eye">CONTENTS ・ PERIOD 03</div><div class="eg"><span class="eg-text">以 <b class="eg-name">艾莎與安娜</b> 為例</span></div></div>
+<div class="notebook">
+<div class="stack"><article class="leaf active" id="p3-s0" data-i="0"><h2><span class="n">00</span>這個時期的時代背景</h2><div class="ctxbox"><ul><li>第三次女性主義浪潮中的新女性主義：女性追求完全自主，男性凝視被女性的敘事視角取代。</li><li>社會期待轉向多元包容、生態責任與女性領袖。</li><li>迪士尼進入 3D 時代，開始塑造更多元、更具人性化特徵的角色。</li><li>愛情不再是故事的唯一主線，「真愛」被重新詮釋為母女、姊妹之情與自我接納。</li></ul></div></article><article class="leaf" id="p3-s1" data-i="1"><h2><span class="n">01</span>基本資料<span class="eg-tag">以 艾莎與安娜 為例</span></h2><div class="tiles"><div class="tile"><div class="k">人物名稱</div><div class="v">艾莎（Elsa）與安娜（Anna）</div></div><div class="tile"><div class="k">所屬作品</div><div class="v">《冰雪奇緣》（2013），改編自安徒生童話《白雪皇后》</div></div><div class="tile"><div class="k">出現年代</div><div class="v">2013 年（當代發展期）</div></div><div class="tile"><div class="k">國家與文化背景</div><div class="v">北歐的阿倫黛爾王國</div></div><div class="tile"><div class="k">媒體類型</div><div class="v">迪士尼 3D 長篇動畫電影</div></div><div class="tile"><div class="k">形象屬性</div><div class="v">迪士尼動畫螢幕女王／公主（虛構形象）</div></div></div></article><article class="leaf" id="p3-s2" data-i="2"><h2><span class="n">02</span>媒體呈現的女性特質<span class="eg-tag">以 艾莎與安娜 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌與身體形象</h3><p>艾莎：銀髮、冰雪華服，高冷自信。安娜：紅髮、雀斑，活潑堅韌。</p></div><div class="tc"><h3>性格與道德特質</h3><p>艾莎從壓抑自閉走向靈魂解放；安娜勇敢無畏、珍視親情。艾莎以〈Let It Go〉彰顯自我。</p></div><div class="tc"><h3>家庭／愛情／職業角色</h3><p>女王與公主；理想是保護家園、拯救姊妹。</p></div><div class="tc"><h3>理想與人生目標</h3><p>艾莎追求靈魂解放與接納自我；安娜追求守護手足親情與王國。</p></div></div></article><article class="leaf" id="p3-s3" data-i="3"><h2><span class="n">03</span>五個面向分析<span class="eg-tag">以 艾莎與安娜 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌形象</h3><p>艾莎以冰雪魔法、冷色系服裝與女王氣質呈現；安娜則以活潑表情、溫暖色彩與親切感形成對照。</p></div><div class="tc"><h3>行動能力</h3><p>艾莎從壓抑魔法到學習接納自己；安娜則主動踏上旅程尋找姊姊。兩人都在關鍵時刻作出推動故事的決定。</p></div><div class="tc"><h3>愛情觀</h3><p>故事不再以王子戀愛作為核心，轉而強調姊妹之間的真愛與自我接納，重新定義「真愛」的意義。</p></div><div class="tc"><h3>社會角色</h3><p>艾莎承擔女王的治理責任，安娜則是公主並逐步成為重要的王國領導者，女性角色掌握公共權力。</p></div><div class="tc"><h3>人際關係</h3><p>姊妹關係是故事核心；她們從隔閡、誤解到理解彼此，並透過信任與支持共同化解危機。</p></div></div></article><article class="leaf" id="p3-s4" data-i="4"><h2><span class="n">04</span>媒體評價<span class="eg-tag">以 艾莎與安娜 為例</span></h2><div class="quote"><div class="lbl">當時的媒體與大眾怎麼說</div><p>這是迪士尼歷史上最成功的公主／女王電影，被全球媒體譽為最具創新精神的動畫史詩。</p></div>
+<div class="pc">
+<div class="good"><div class="lbl">肯定</div><p>極高肯定它對「真愛」概念的重新闡釋（手足親情）。</p></div>
+<div class="bad"><div class="lbl">批評</div><p>學者批評艾莎靠魔法輕鬆擺脫壓迫的環境，在現實中較為理想化。</p></div>
+</div>
+<div class="expect"><div class="lbl">反映的性別期待</div><p>完全反映 21 世紀第三次女性主義浪潮下，女性追求自我認同、反男性凝視的期待。</p></div></article><article class="leaf" id="p3-s5" data-i="5"><h2><span class="n">05</span>我們的觀察</h2><div class="spec"><div class="lbl">女性自主性程度光譜<small>　同時期公主共同的觀察</small></div>
+<div class="track"><span class="nd" style="left:0%"></span><span class="lb" style="left:0%">自主性較低</span><span class="nd" style="left:50%"></span><span class="lb" style="left:50%">自主性中等</span><span class="nd" style="left:100%"></span><span class="lb" style="left:100%">自主性較高</span><span class="you" data-pos="80" style="left:80%"><span>這個時期</span></span></div>
+<ul class="dims"><li class="dim"><i>—</i><b>外貌形象</b><span>外貌雖更多元，仍帶有迪士尼公主的審美框架</span><em>+0</em></li><li class="dim on"><i>✓</i><b>行動能力</b><span>主動出海、出走、尋找姊姊並承擔後果</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>愛情觀</b><span>主線轉向親情、姊妹情誼與自我接納</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>社會角色</b><span>女王、酋長繼承人等領導身分</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>人際關係</b><span>母女、姊妹關係成為故事核心</span><em>+20%</em></li></ul><p class="rule">以五個面向評分，每符合一個面向 +20%。</p></div><h3 class="og">我們的想法</h3><div class="obs3"><div class="obs"><span class="otag">梅莉達</span><p>迪士尼的公主角色對於愛情以外的故事本來就不佔多數，雖然近年來有所增加，但更多是有明確的對抗對象，即反派，而梅莉達與王后之間的拉扯是公主系列裡面少見呈現家庭之間的問題的，從電影裡可以看出，即使梅莉達與母親有深厚的親情，卻依然會因為不合適的溝通方式產生衝突。這種常見的家庭困境更能讓人感同身受。</p></div><div class="obs"><span class="otag">艾莎與安娜</span><p>艾莎是我最喜歡的迪士尼角色，電影前半段重點講述他的壓抑與痛苦，並與不知內情的安娜做對比，讓這個人物的個性更加突出，而且冰雪奇緣是迪士尼公主系列中第一個擺脫「愛只能是愛情」敘事的電影，重點刻畫親情之愛。在人物塑造方面，艾莎跟安娜都有自己個性上必須克服的缺點，像是艾莎面對困難時傾向於一個人扛，隔開眾人。而安娜熱血卻衝動，容易輕信於他人，也讓我覺得角色更加的有血有肉。</p></div><div class="obs"><span class="otag">莫娜</span><p>莫娜是酋長繼承人，違抗禁令獨自出海、歸還心臟，並以領導者的身分帶領族人，過程中不需要以愛情作為任何條件，展現高度的主體性。</p></div></div><h3 class="og">他人的經驗</h3><div class="obs3"><div class="obs"><span class="otag">梅莉達</span><p>我對《勇敢傳說》的印象是蠻好看的，雖然劇情有點忘了。我記得女主角的角色曲線很完整，探討的主題也很棒，講的是母女互相理解的過程：雙方都有需要被保護的一面，也因此能夠體諒彼此。如果媽媽一直是高高在上的大人，梅莉達一直是高度武裝的叛逆少女，她們就只會看到對方強硬的一面，失望對方為什麼不能為自己軟化。但電影裡媽媽變成了需要被保護的熊，梅莉達因此理解媽媽的脆弱，媽媽也看見梅莉達溫柔、體貼又勇敢的一面，最後才能世紀大和解。這或許也是少數在結局中真正變得更完整、更立體的迪士尼公主。</p></div><div class="obs"><span class="otag">梅莉達</span><p>以個性來說，我很喜歡梅莉達。她不像刻板印象中的公主，不喜歡繁文縟節就放在一邊，也不會讓自己成為王室的棋子。比賽射箭時，她嫌公主的衣服礙事，當場把衣服撕開，有種撕開女性刻板印象與限制的感覺，接著還射出比所有男性都好的成績。她敢愛敢恨、敢作敢當，個性雖然衝動，卻很誠懇地想彌補自己的錯，不想不了了之或裝傻；在補救的過程中，她也變得更成熟、更懂得傾聽。</p></div><div class="obs"><span class="otag">艾莎與安娜</span><p>我喜歡艾莎與安娜，因為我和妹妹的感情也很好、個性卻差很多，都很珍惜彼此。一開始我以為只是普通的童話，由王子拯救公主，沒想到故事發展的是姊妹之間的親情，以女性為主角，也沒有被物化的感覺。艾莎不再像以前的公主那樣依附王子，自己也可以很勇敢、很厲害，整體故事也比較好看。</p></div><div class="obs"><span class="otag">艾莎與安娜</span><p>艾莎的個性很不一樣，不是大家閨秀的樣子。電影把她的焦慮、困境與自我迷失處理得很深刻，所以後來她找到自我的時刻才更加刻骨銘心、令人感動。相較於之前乖巧、含蓄、個性不夠鮮明的公主，《冰雪奇緣》的角色更有自己的個性與想法。</p></div><div class="obs"><span class="otag">莫娜</span><p>父親因過去的創傷禁止族人出海，是她最大的阻力；半神茂伊則從抗拒到並肩作戰。支持與阻力並存，她仍以行動說服身邊的人。</p></div></div></article><article class="leaf" id="p3-s6" data-i="6"><h2><span class="n">06</span>資料來源<span class="eg-tag">以 艾莎與安娜 為例</span></h2><div class="src">
+<div class="tc"><h3>電影片段／場景</h3><ul><li>艾莎在雪山演唱〈Let It Go〉並建造冰雪城堡</li><li>安娜看穿漢斯的野心</li><li>安娜化為冰雕擋劍，救下艾莎</li><li>姊妹相擁，融化冰封</li></ul></div>
+<div class="tc"><h3>學術文獻</h3><ul><li>譚默涵 (2017)</li><li>田雨卉 (2022)</li><li>張欣然 &amp; 孫心乙 (2023)</li><li>邵佰策 (2025)</li></ul></div>
+</div></article></div>
+<nav aria-label="內容分頁" class="tabs"><button class="tab on" data-go="0" type="button">時代背景</button><button class="tab" data-go="1" type="button">基本資料</button><button class="tab" data-go="2" type="button">女性特質</button><button class="tab" data-go="3" type="button">五個面向</button><button class="tab" data-go="4" type="button">媒體評價</button><button class="tab" data-go="5" type="button">我們的觀察</button><button class="tab" data-go="6" type="button">資料來源</button></nav>
+</div>
+</section>
+<footer class="foot"><div class="wrap"><p><b>APC Final Project G6</b> ・ 迪士尼公主的女性形象變遷</p></div></footer>
+</div>
+<div class="detail" data-p="4" hidden="" id="detail-p4" data-example="拉雅">
+<div class="topbar"><div class="wrap">
+<button class="back" data-home="" type="button">← 回到四個時期</button>
+<span class="crumb">第 4 時期 ・ <b>2020–至今 多元身分與自我認同</b></span>
+</div></div>
+<section class="bookwrap" aria-label="2020–至今 公主檔案">
+<div class="book-cover"><div class="book"><div class="pg pg-l"></div><div class="spine"></div><div class="pg pg-r"></div></div></div>
+<div class="book-ctrl">
+<button aria-label="上一位公主" class="rbtn prev" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="mid"><div class="dots"></div><div class="nowname"></div><div class="autobar"><i></i></div></div>
+<button aria-label="下一位公主" class="rbtn next" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</section>
+<div class="slides" hidden=""><article class="slide" data-id="raya_namaari" data-name="拉雅">
+<div class="sl-l"><div class="pg-head"><div class="ep">2021 ・ 《尋龍傳說》</div><h1>拉雅</h1><div class="en">Raya</div><div class="chips"><span class="chip">沒有王子的女性主角</span><span class="chip">多元身分與自我認同</span></div></div><figure class="polaroid"><img alt="拉雅" src="images/raya_namaari.jpg"/><figcaption>Raya &amp; Namaari</figcaption></figure><div class="folio"><span>PRINCESS FILES</span><span>PERIOD 04</span></div></div>
+<div class="sl-r"><div class="say"><div class="msg"><div class="bubble">我是龍心族的公主，深棕色肌膚，戴著斗笠、披著斗篷，像個俠客一樣。我警覺性很高，不太容易相信人。五百年前，神龍們犧牲自己，將所有魔力凝聚成一顆「龍珠」驅逐了魔物「莊」，可人類獲救後卻因貪婪爭奪龍珠，分裂成龍心、龍牙、龍爪、龍脊、龍尾五大部族。</div></div><div class="msg"><div class="bubble">而我的父親試圖召集各部族重修舊好，卻因我輕信納馬麗，打碎了龍珠，黑魔席捲大地，父親變成了石頭，將最後的碎片交予我。為此，我走遍荒涼大地，終於在河盡頭喚醒了傳說中最後一條神龍「西蘇」，並決定一起集齊五塊龍珠碎片。</div></div><div class="msg"><div class="bubble">當只差最後一塊碎片時，我與納瑪莉再次對峙，混亂中納瑪莉的十字弓走火射殺了西蘇；失去神龍的魔法後，河水乾涸，莊大舉入侵。我沒有怪他，反而領悟到西蘇曾說的「必須先踏出信任的第一步」，主動將自己的龍珠碎片交給宿敵納瑪莉，成功釋放神龍魔法。</div></div></div><div class="folio"><span>拉雅</span><span>1 / 1</span></div></div>
+</article></div>
+<section class="cwrap">
+<div class="deco" aria-hidden="true">2020–至今</div>
+<div class="c-top"><div class="c-eye">CONTENTS ・ PERIOD 04</div><div class="eg"><span class="eg-text">以 <b class="eg-name">拉雅</b> 為例</span></div></div>
+<div class="notebook">
+<div class="stack"><article class="leaf active" id="p4-s0" data-i="0"><h2><span class="n">00</span>這個時期的時代背景</h2><div class="ctxbox"><ul><li>第四次女性主義浪潮：推翻社會性別規範、主張同工同酬、替所有女性發聲。</li><li>動畫中的女性從「缺位」走向「反凝視」與「絕對主體」。</li><li>強調差異化、多元化的女性力量與自我建構。</li></ul></div></article><article class="leaf" id="p4-s1" data-i="1"><h2><span class="n">01</span>基本資料<span class="eg-tag">以 拉雅 為例</span></h2><div class="tiles"><div class="tile"><div class="k">人物名稱</div><div class="v">拉雅（Raya）</div></div><div class="tile"><div class="k">所屬作品</div><div class="v">《尋龍傳說》（2021），改編自東南亞文化</div></div><div class="tile"><div class="k">出現年代</div><div class="v">2021 年（當代發展期最新作品）</div></div><div class="tile"><div class="k">國家與文化背景</div><div class="v">東南亞的龍佑之邦（Kumandra）</div></div><div class="tile"><div class="k">媒體類型</div><div class="v">迪士尼 3D 長篇動畫電影</div></div><div class="tile"><div class="k">形象屬性</div><div class="v">迪士尼動畫螢幕公主／女俠客（虛構形象）</div></div></div></article><article class="leaf" id="p4-s2" data-i="2"><h2><span class="n">02</span>媒體呈現的女性特質<span class="eg-tag">以 拉雅 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌與身體形象</h3><p>深棕色肌膚，戴斗笠、披斗篷，穿著適合行動與戰鬥的服裝，呈現女俠客的風範。</p></div><div class="tc"><h3>性格與道德特質</h3><p>果斷、警惕、果敢、武藝高強，具有大局觀。</p></div><div class="tc"><h3>家庭／愛情／職業角色</h3><p>龍心族公主與女俠客；理想是尋找神龍水晶、重建信任並拯救世界。</p></div><div class="tc"><h3>理想與人生目標</h3><p>重聚分崩離析的王國，拯救全體石化的族人。</p></div></div></article><article class="leaf" id="p4-s3" data-i="3"><h2><span class="n">03</span>五個面向分析<span class="eg-tag">以 拉雅 為例</span></h2><div class="cards2"><div class="tc"><h3>外貌形象</h3><p>拉雅以斗笠、斗篷、長褲與武器呈現俠客形象，外貌設計強調行動便利、警覺與戰鬥能力。</p></div><div class="tc"><h3>行動能力</h3><p>她主動踏上旅程、尋找龍珠碎片並召集夥伴，能在危機中戰鬥、判斷與作出關鍵決策。</p></div><div class="tc"><h3>愛情觀</h3><p>故事沒有以異性戀愛情作為主線，核心轉向信任、承諾與群體合作。</p></div><div class="tc"><h3>社會角色</h3><p>她是龍心族公主，也是肩負重建國家使命的戰士；她的身分不只來自王族，也來自實際承擔的責任。</p></div><div class="tc"><h3>人際關係</h3><p>她與西蘇及旅途中夥伴建立合作關係，並必須重新面對宿敵納馬麗，在衝突中學習信任。</p></div></div></article><article class="leaf" id="p4-s4" data-i="4"><h2><span class="n">04</span>媒體評價<span class="eg-tag">以 拉雅 為例</span></h2><div class="quote"><div class="lbl">當時的媒體與大眾怎麼說</div><p>被學界視為迪士尼徹底完成女性從「缺位」走向「反凝視」與「絕對主體」的里程碑。</p></div>
+<div class="pc">
+<div class="good"><div class="lbl">肯定</div><p>極高肯定它反傳統的外貌符號與強大的女性力量。</p></div>
+<div class="bad"><div class="lbl">批評</div><p>學者批評它講述的仍是與實際東方沒有直接關係的西方式冒險故事，文化雜糅的本質沒有改變。</p></div>
+</div>
+<div class="expect"><div class="lbl">反映的性別期待</div><p>反映當前第四次女性主義浪潮下，推翻社會性別規範、主張同工同酬、替所有女性發聲的最新期待。</p></div></article><article class="leaf" id="p4-s5" data-i="5"><h2><span class="n">05</span>我們的觀察</h2><div class="spec"><div class="lbl">女性自主性程度光譜<small>　同時期公主共同的觀察</small></div>
+<div class="track"><span class="nd" style="left:0%"></span><span class="lb" style="left:0%">自主性較低</span><span class="nd" style="left:50%"></span><span class="lb" style="left:50%">自主性中等</span><span class="nd" style="left:100%"></span><span class="lb" style="left:100%">自主性較高</span><span class="you" data-pos="100" style="left:100%"><span>這個時期</span></span></div>
+<ul class="dims"><li class="dim on"><i>✓</i><b>外貌形象</b><span>斗笠、斗篷與武器，強調行動與警覺</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>行動能力</b><span>主動踏上旅程、領導夥伴並作出關鍵決策</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>愛情觀</b><span>沒有以愛情為主線，核心是信任與合作</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>社會角色</b><span>公主同時也是肩負重建使命的戰士</span><em>+20%</em></li><li class="dim on"><i>✓</i><b>人際關係</b><span>與宿敵、夥伴從衝突走向互信</span><em>+20%</em></li></ul><p class="rule">以五個面向評分，每符合一個面向 +20%。</p></div><h3 class="og">我們的想法</h3><div class="obs3"><div class="obs"><span class="otag">拉雅</span><p>拉雅因為童年遭背叛、父親石化，變得多疑、防備心重，不像其他公主性格多偏正向，卻更為合理且立體。且拉雅的宿敵納馬麗不再是個男性角色，兩者的對決有來有往、勢均力敵。不過我覺得比較可惜的一點是，電影情節裡一再強調信任，卻對於為何信任的鋪陳較為不足，納馬麗幾次背叛造成悲劇，拉雅卻唯有信任納馬麗才能拯救村莊，如果在人物的動機著墨更多劇情或許會更加順暢。</p></div><div class="obs"><span class="otag">納馬麗</span><p>納馬麗同樣是部族公主，為保護自己的族人而行動，也在衝突中面對信任與背叛的代價。她不只是對手，更是與拉雅互為鏡像的另一種女性主體。</p></div></div><h3 class="og">他人的經驗</h3><div class="obs3"><div class="obs"><span class="otag">拉雅</span><p>拉雅與納馬麗的關係顯示，信任並非毫無保留地相信，而是在衝突與責任中作出選擇。夥伴們最後共同承擔風險，說明故事中的力量來自女性角色之間的合作，以及群體願意改變彼此立場。</p></div><div class="obs"><span class="otag">納馬麗</span><p>西蘇與同行夥伴看見的納馬麗不只是敵人，也是能被理解與改變的人；大家最後選擇信任她，說明旁人的眼光也隨著故事而改變。</p></div></div></article><article class="leaf" id="p4-s6" data-i="6"><h2><span class="n">06</span>資料來源<span class="eg-tag">以 拉雅 為例</span></h2><div class="src">
+<div class="tc"><h3>電影片段／場景</h3><ul><li>拉雅披著斗篷、騎乘獸冒險</li><li>拉雅與納馬麗多次雙刀肉搏</li><li>眾人選擇信任納馬麗，獻出晶石拯救全體族人</li></ul></div>
+<div class="tc"><h3>學術文獻</h3><ul><li>田雨卉 (2022)</li><li>邵佰策 (2025)</li><li>張欣然 &amp; 孫心乙 (2023)</li></ul></div>
+</div></article></div>
+<nav aria-label="內容分頁" class="tabs"><button class="tab on" data-go="0" type="button">時代背景</button><button class="tab" data-go="1" type="button">基本資料</button><button class="tab" data-go="2" type="button">女性特質</button><button class="tab" data-go="3" type="button">五個面向</button><button class="tab" data-go="4" type="button">媒體評價</button><button class="tab" data-go="5" type="button">我們的觀察</button><button class="tab" data-go="6" type="button">資料來源</button></nav>
+</div>
+</section>
+<footer class="foot"><div class="wrap"><p><b>APC Final Project G6</b> ・ 迪士尼公主的女性形象變遷</p></div></footer>
+</div>
+<script>
+(function () {
+  'use strict';
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+
+  var AUTOPLAY_MS = 20000;
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mqSingle = window.matchMedia('(max-width:860px)');
+
+  var home = $('#home');
+  var pages = $$('.detail');
+  var homeScrollY = 0;
+  var current = null;           // 目前開啟的時期頁 { page, book, notebook }
+  var ctrl = {};                // 每個時期頁的控制器
+
+  // 舊代碼 → 時期與頁碼
+  var MAP = {
+    p1: ['p1', 0], p2: ['p2', 0], p3: ['p3', 0], p4: ['p4', 0],
+    snow: ['p1', 0], cinderella: ['p1', 1],
+    ariel: ['p2', 0], belle: ['p2', 1], jasmine: ['p2', 2], mulan: ['p2', 3],
+    merida: ['p3', 0], elsa_anna: ['p3', 1], moana: ['p3', 2],
+    raya_namaari: ['p4', 0]
+  };
+
+  function setHash(v) { try { history.replaceState(null, '', v); } catch (e) {} }
+
+  /* ───────────────── 公主翻書 ───────────────── */
+  function createBook(page) {
+    var slides = $$('.slides .slide', page).map(function (s) {
+      return { id: s.getAttribute('data-id'), name: s.getAttribute('data-name'),
+               l: $('.sl-l', s).innerHTML, r: $('.sl-r', s).innerHTML };
+    });
+    var n = slides.length;
+    var book = $('.book', page), pgL = $('.pg-l', book), pgR = $('.pg-r', book);
+    var prev = $('.rbtn.prev', page), next = $('.rbtn.next', page);
+    var dotsBox = $('.dots', page), nowName = $('.nowname', page), bar = $('.autobar', page);
+    var cur = 0, busy = false, timer = null, active = false, single = mqSingle.matches;
+
+    var dots = slides.map(function (s, i) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.setAttribute('aria-label', '翻到：' + s.name); b.title = s.name;
+      b.addEventListener('click', function () { go(i, i > cur ? 1 : -1); });
+      dotsBox.appendChild(b);
+      return b;
+    });
+    if (n < 2) { prev.disabled = true; next.disabled = true; dotsBox.style.display = 'none'; bar.style.display = 'none'; }
+
+    function one(i) { return slides[i].l + slides[i].r; }
+
+    function paint(i) {
+      if (single) { pgR.innerHTML = one(i); pgL.innerHTML = ''; }
+      else { pgL.innerHTML = slides[i].l; pgR.innerHTML = slides[i].r; }
+      dots.forEach(function (d, k) { d.classList.toggle('on', k === i); });
+      nowName.textContent = slides[i].name + (n > 1 ? '　' + (i + 1) + ' / ' + n : '');
+    }
+
+    function restartBar() {
+      bar.classList.remove('run');
+      void bar.offsetWidth;
+      if (active && n > 1) bar.classList.add('run');
+    }
+    function schedule() {
+      clearTimeout(timer);
+      restartBar();
+      if (active && n > 1 && !document.hidden) {
+        timer = setTimeout(function () { go((cur + 1) % n, 1); }, AUTOPLAY_MS);
+      }
+    }
+
+    function face(cls, html) {
+      var d = document.createElement('div');
+      d.className = 'face ' + cls;
+      d.innerHTML = html;
+      return d;
+    }
+
+    function go(j, dir) {
+      if (busy || j === cur || n < 2) return;
+      if (reduce) { cur = j; paint(j); schedule(); return; }
+      busy = true;
+      clearTimeout(timer);
+      bar.classList.remove('run');
+      var f = document.createElement('div');
+      f.className = 'flipper ' + (dir > 0 ? 'fwd' : 'bwd') + (single ? ' one' : '');
+      if (single) {
+        if (dir > 0) {
+          f.appendChild(face('ft pg pg-r', one(cur)));
+          f.appendChild(face('bk pg pg-r', ''));
+          pgR.innerHTML = one(j);
+        } else {
+          f.appendChild(face('ft pg pg-r', one(j)));
+          f.appendChild(face('bk pg pg-r', ''));
+        }
+      } else if (dir > 0) {
+        f.appendChild(face('ft pg pg-r', slides[cur].r));
+        f.appendChild(face('bk pg pg-l', slides[j].l));
+        pgR.innerHTML = slides[j].r;
+      } else {
+        f.appendChild(face('ft pg pg-l', slides[cur].l));
+        f.appendChild(face('bk pg pg-r', slides[j].r));
+        pgL.innerHTML = slides[j].l;
+      }
+      book.appendChild(f);
+      f.addEventListener('animationend', function (e) {
+        if (e.target !== f) return;
+        cur = j; paint(j);
+        if (f.parentNode) f.parentNode.removeChild(f);
+        busy = false;
+        schedule();
+      });
+    }
+
+    prev.addEventListener('click', function () { go((cur - 1 + n) % n, -1); });
+    next.addEventListener('click', function () { go((cur + 1) % n, 1); });
+
+    function onMode() {
+      if (mqSingle.matches === single) return;
+      single = mqSingle.matches;
+      $$('.flipper', book).forEach(function (x) { x.remove(); });
+      busy = false; paint(cur);
+    }
+    if (mqSingle.addEventListener) mqSingle.addEventListener('change', onMode);
+
+    paint(0);
+
+    return {
+      show: function (i) { cur = Math.min(Math.max(i || 0, 0), n - 1); busy = false; $$('.flipper', book).forEach(function (x) { x.remove(); }); paint(cur); },
+      start: function () { active = true; schedule(); },
+      stop: function () { active = false; clearTimeout(timer); bar.classList.remove('run'); },
+      prev: function () { prev.click(); },
+      next: function () { next.click(); },
+      resume: schedule
+    };
+  }
+
+  /* ───────────────── 內容翻頁筆記本 ───────────────── */
+  function createNotebook(page) {
+    var stack = $('.stack', page);
+    var leaves = $$('.leaf', stack);
+    var tabs = $$('.tab', page);
+    var egName = $('.eg-name', page);
+    var egText = $('.eg-text', page);
+    var example = page.getAttribute('data-example');
+    var cur = 0, busy = false;
+
+    function minH() { return mqSingle.matches ? 420 : 760; }
+    function setH(h) { stack.style.height = Math.max(h, minH()) + 'px'; }
+
+    function label(i) {
+      if (i === 5) { egText.innerHTML = '<b class="eg-name">同時期公主共同觀察</b>'; }
+      else { egText.innerHTML = '以 <b class="eg-name">' + example + '</b> 為例'; }
+    }
+
+    function clean() {
+      leaves.forEach(function (l) { l.classList.remove('turn-out', 'turn-in'); });
+    }
+
+    function go(j, animate) {
+      if (busy) return;
+      if (j === cur && animate !== false) return;
+      var old = leaves[cur], nw = leaves[j], dir = j > cur ? 1 : -1;
+      tabs.forEach(function (t, k) { t.classList.toggle('on', k === j); });
+      label(j);
+      if (animate === false || reduce || j === cur) {
+        clean();
+        leaves.forEach(function (l, k) { l.classList.toggle('active', k === j); });
+        cur = j;
+        setH(nw.offsetHeight);
+        return;
+      }
+      busy = true;
+      setH(Math.max(old.offsetHeight, nw.offsetHeight));
+      nw.classList.add('active');
+      var mover = dir > 0 ? old : nw;
+      mover.classList.add(dir > 0 ? 'turn-out' : 'turn-in');
+      var done = false;
+      function finish() {
+        if (done) return; done = true;
+        clean();
+        old.classList.remove('active');
+        nw.classList.add('active');
+        cur = j; busy = false;
+        setH(nw.offsetHeight);
+      }
+      mover.addEventListener('animationend', function (e) { if (e.target === mover) finish(); });
+      setTimeout(finish, 1300);
+      // 切換時，若筆記本頂端已捲出畫面，帶回可視範圍
+      var top = $('.cwrap', page).getBoundingClientRect().top;
+      if (top < 0) window.scrollTo({ top: window.pageYOffset + top - 10, behavior: 'smooth' });
+    }
+
+    tabs.forEach(function (t, k) { t.addEventListener('click', function () { go(k); }); });
+
+    if ('ResizeObserver' in window) {
+      var ro = new ResizeObserver(function () { if (!busy && !page.hidden) setH(leaves[cur].offsetHeight); });
+      leaves.forEach(function (l) { ro.observe(l); });
+    }
+    window.addEventListener('resize', function () { if (!busy && !page.hidden) setH(leaves[cur].offsetHeight); });
+
+    return { reset: function () { cur = 0; busy = false; go(0, false); } };
+  }
+
+  /* ───────────────── 頁面切換 ───────────────── */
+  function getCtrl(pid) {
+    if (!ctrl[pid]) {
+      var page = document.getElementById('detail-' + pid);
+      ctrl[pid] = { page: page, book: createBook(page), nb: createNotebook(page) };
+    }
+    return ctrl[pid];
+  }
+
+  function stopAll() { Object.keys(ctrl).forEach(function (k) { ctrl[k].book.stop(); }); }
+
+  function openPrincess(id, updateAddress) {
+    var m = MAP[id];
+    if (!m) { console.warn('找不到：' + id); return; }
+    if (home && !home.hidden) homeScrollY = window.scrollY || window.pageYOffset || 0;
+    if (home) home.hidden = true;
+    stopAll();
+    pages.forEach(function (p) { p.hidden = p.id !== 'detail-' + m[0]; });
+    var c = getCtrl(m[0]);
+    current = c;
+    c.book.show(m[1]);
+    c.nb.reset();
+    window.scrollTo(0, 0);
+    c.book.start();
+    if (updateAddress !== false) setHash('#/p/' + id);
+  }
+
+  function returnHome() {
+    stopAll();
+    current = null;
+    pages.forEach(function (p) { p.hidden = true; });
+    if (home) home.hidden = false;
+    window.scrollTo(0, homeScrollY || 0);
+    setHash('#/');
+  }
+
+  document.addEventListener('click', function (e) {
+    var open = e.target.closest('[data-open]');
+    if (open && !open.disabled) { e.preventDefault(); openPrincess(open.getAttribute('data-open')); return; }
+    var h = e.target.closest('[data-home]');
+    if (h) {
+      e.preventDefault();
+      if (home && !home.hidden) window.scrollTo({ top: 0, behavior: 'smooth' });
+      else returnHome();
+    }
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (!current || /INPUT|TEXTAREA|SELECT/.test((e.target.tagName || ''))) return;
+    if (e.key === 'ArrowLeft') current.book.prev();
+    else if (e.key === 'ArrowRight') current.book.next();
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (!current) return;
+    if (document.hidden) current.book.stop(); else current.book.start();
+  });
+
+  var cta = $('#cta'), explore = $('#explore');
+  if (cta && explore) cta.addEventListener('click', function () { explore.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+
+  var match = (window.location.hash || '').match(/^#\/p\/([a-zA-Z0-9_-]+)$/);
+  if (match) openPrincess(match[1], false);
+})();
+
+</script>
+</body></html>
